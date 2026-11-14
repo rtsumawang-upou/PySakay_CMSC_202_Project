@@ -1,0 +1,2 @@
+date,member_name,hours,what_i_did,functions_touched,problems_met
+2026-11-14,Blessed Valencia,1.0,"Drafted the initial file structure and planned the CSV data needed for the Para Po! project.","stops.csv; routes.csv; trip_history.csv","None"
