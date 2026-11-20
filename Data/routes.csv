@@ -1,1 +1,16 @@
 route_name,stop_a,stop_b,distance_km
+Rizal Route,Rizal Public Market,FPIP Gate Entrance,2.8
+Rizal Route,FPIP Gate Entrance,S&M Mall,8
+Mabini Route,Tandang Sora / Demetria Reynado Intersection,Philand Drive,3.4
+Mabini Route,Philand Drive,St. James College,2.5
+Bonifacio Route,Bonifacio East Central School,Waltermore Mart,5
+Bonifacio Route,Waltermore Mart,Bonifacio Bay Mall,7
+Luna Route,Los Banos Junction,Robinson's Mall,1
+Jacinto Route,Olivarez Plaza,UPLB Main Gate,1.5
+Jacinto Route,UPLB Main Gate,Raymundo Gate,1
+Del Pilar Route,Del Pilar Public Market,Colegio de Sta. Teresa de Avila,2.5
+Del Pilar Route,Colegio de Sta. Teresa de Avila,S&M Mall Fairview,1
+Silang Route,Monterey Hills,MSH Academy,1.3
+Silang Route,MSH Academy,Ayala Malls Feliz,2.5
+Aguinaldo Route,University of San Carlos - Aguinaldo Campus,Gaisano Country Mall,1.6
+Aguinaldo Route,Gaisano Country Mall,Aguinaldo Business Park,4
