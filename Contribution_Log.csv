@@ -14,5 +14,5 @@ date,member_name,hours,what_i_did,functions_touched,problems_met
 2026-11-20,Romilton Sumawang,4.0,Drafted and revised Design Doc 5c (fare calculation): fare rules; rationale; interface; pseudocode; 5-case trace table; added to CMSC202 PROJECT.docx,calculate_path_fare_and_breakdown (design only),Float noise in ride km and fare rounding handled with ROUND rules; settings keys and parameters still open for Sync 3
 2026-11-21,Blessed Valencia,4.0,"Revised the stops and routes, drafted and added the Data Design section in CMSC202 PROJECT.docx","stops.csv; routes.csv; CMSC202 PROJECT.docx","None"
 2026-11-20,Marizen Simon,4.0,"Completed the Feature List and Menu Structure for the Design Document.","Feature List and Menu Structure (design)","None"
-2026-11-21,Marizen Simon,3.5,"Drafted the Main Menu Loop pseudocode with menu input validation and attended the weekly group meeting to discuss project progress.","Main Menu Loop (design/pseudocode)","None"
+2026-11-21,Marizen Simon,3.0,"Drafted the Main Menu Loop pseudocode with menu input validation and attended the weekly group meeting to discuss project progress.","Main Menu Loop (design/pseudocode)","None"
 2026-11-17,Jethneil Joem Calayan,4.0,"Drafted pseudocode, handtrace, algorithm and test cases for recursive path finder function.","recursive path finder","None"
