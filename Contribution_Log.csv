@@ -12,8 +12,9 @@ date,member_name,hours,what_i_did,functions_touched,problems_met
 2026-11-19,Blessed Valencia,1.0,"Drafted the stops, and routes based on the provided details from team members","stops.csv; routes.csv","None"
 2026-11-19,Jess David Doria,4.0,"Drafted problem description, drafted pseudocode for trip history and dictionary counting","design document","None"
 2026-11-20,Romilton Sumawang,4.0,Drafted and revised Design Doc 5c (fare calculation): fare rules; rationale; interface; pseudocode; 5-case trace table; added to CMSC202 PROJECT.docx,calculate_path_fare_and_breakdown (design only),Float noise in ride km and fare rounding handled with ROUND rules; settings keys and parameters still open for Sync 3
-2026-11-21,Blessed Valencia,4.0,"Revised the stops and routes, drafted and added the Data Design section in CMSC202 PROJECT.docx","stops.csv; routes.csv; CMSC202 PROJECT.docx","None"
+2026-11-21,Blessed Valencia,4.0,"Revised the stops and routes, drafted and added the Data Design section in CMSC202 PROJECT.docx","stops.csv; routes.csv","None"
 2026-11-20,Marizen Simon,4.0,"Completed the Feature List and Menu Structure for the Design Document.","Feature List and Menu Structure (design)","None"
 2026-11-21,Marizen Simon,3.0,"Drafted the Main Menu Loop pseudocode with menu input validation and attended the weekly group meeting to discuss project progress.","Main Menu Loop (design/pseudocode)","None"
 2026-11-17,Jethneil Joem Calayan,4.0,"Drafted pseudocode, handtrace, algorithm and test cases for recursive path finder function.","recursive path finder","None"
 2026-11-22,Jethneil Joem Calayan,3.0,"Revisited pseudocode, handtrace, algorithm and test cases with revised routes and stops.","recursive path finder","None"
+2026-11-22,Blessed Valencia,4.0,"Participated in the weekly progress meeting and revised stops.csv and routes.csv based on the team's alignment, including bidirectional routes and transfer points. Updated the Data Design section to reflect the revised route structure.","stops.csv; routes.csv","None"
