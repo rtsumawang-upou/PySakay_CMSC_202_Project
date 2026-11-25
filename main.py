@@ -19,14 +19,33 @@ def get_group_settings(seed):
 
     return settings
 
+
 def display_start_screen(seed, settings):
     """Display the project information and calculated group settings."""
+
+    members = [
+        "Jess David Doria",
+        "Marizen Simon",
+        "Blessed Valencia",
+        "Lea Valdez",
+        "Kristel Hernandez",
+        "Jethneil Joem Calayan",
+        "Romilton Sumawang",
+        "Jessamaine Tangoan"
+    ]
 
     print("=" * 50)
     print("        PARA PO! JEEPNEY ROUTE FINDER")
     print("                    PySakay")
     print("=" * 50)
     print("Group 12")
+    print()
+    print("Group Members:")
+
+    for member in members:
+        print(f"- {member}")
+
+    print()
     print(f"Group Seed: {seed}")
     print()
     print("Fare Settings:")
@@ -35,6 +54,7 @@ def display_start_screen(seed, settings):
     print(f"Extra Fare: P{settings['extra_km_rate']:.2f}/km")
     print(f"Discount: {settings['discount_rate'] * 100:.0f}%")
     print("=" * 50)
+
 
 def get_valid_menu_choice():
     """Keep asking until the user enters a whole number from 1 to 5."""
@@ -58,6 +78,7 @@ def get_valid_menu_choice():
 
         return choice
 
+
 def main_menu():
     """Display the main menu and repeat until the user chooses Exit."""
 
@@ -75,23 +96,35 @@ def main_menu():
         menu_choice = get_valid_menu_choice()
 
         if menu_choice == 1:
+            # Replace with the Find a Route function later.
             print("Find a Route selected.")
 
         elif menu_choice == 2:
+            # Replace with the View All Stops function later.
             print("View All Stops selected.")
 
         elif menu_choice == 3:
+            # Replace with the Admin Mode function later.
             print("Admin Mode selected.")
 
         elif menu_choice == 4:
+            # Replace with the Most Searched Destinations function later.
             print("Most Searched Destinations selected.")
 
         elif menu_choice == 5:
             print("Thank you for using PySakay!")
             running = False
 
-seed = 7614
-settings = get_group_settings(seed)
 
-display_start_screen(seed, settings)
-main_menu()
+def main():
+    """Start the PySakay program."""
+
+    seed = 7614
+    settings = get_group_settings(seed)
+
+    display_start_screen(seed, settings)
+    main_menu()
+
+
+if __name__ == "__main__":
+    main()
