@@ -27,4 +27,4 @@ date,member_name,hours,what_i_did,functions_touched,problems_met
 2026-11-24,Marizen Simon,5.0,"Implemented and tested the group settings function, start screen, menu input validation, and Main Menu Loop in main.py.","get_group_settings; display_start_screen; get_valid_menu_choice; main_menu","None"
 2026-11-28,Blessed Valencia,3.0,"Updated the Data Design section of Project Design document to clarify the intentionally disconnected Aguinaldo Route, define the chosen_path format, correct Table 09, and specify missing-file behavior","None","None"
 2026-11-28,Blessed Valencia,4.0,"Loaded stops and routes from CSV files into the network dictionary and added missing-file handling.","load_stops(), load_network(), main ()","None"
-2026-11-28,Jethneil Joem Calayan,4.0,"Created the initial version of the recursive path-finding program.","find_paths()","None"
+2026-11-28,Jethneil Joem Calayan,4.0,"Created the initial version of the recursive path-finding program.","find_paths()","Adjusted the program based from the valid input and output format of other functions."
