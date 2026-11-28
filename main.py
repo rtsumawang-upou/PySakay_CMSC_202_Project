@@ -1,6 +1,8 @@
-# PySakay - Para Po! Jeepney Route Finder
-# CMSC 202 - Group 12
-
+"""
+PySakay - Para Po! Jeepney Route Finder
+CMSC 202 - Group 12
+"""
+import csv
 
 def get_group_settings(seed):
     """Calculate and return the fare settings based on the group seed."""
@@ -54,6 +56,119 @@ def display_start_screen(seed, settings):
     print(f"Extra Fare: P{settings['extra_km_rate']:.2f}/km")
     print(f"Discount: {settings['discount_rate'] * 100:.0f}%")
     print("=" * 50)
+
+
+# ============================================================
+# LOAD stops.csv
+# ============================================================
+
+def load_stops(filename):
+    """Load stop names from stops.csv."""
+
+    stops = []
+
+    try:
+        with open(filename, "r", newline="", encoding="utf-8") as file:
+            reader = csv.DictReader(file)
+
+            # Make sure stops.csv has the required column.
+            if reader.fieldnames is None or "stop_name" not in reader.fieldnames:
+                print(
+                    "Error: stops.csv must contain "
+                    "a 'stop_name' column."
+                )
+                return None
+
+            for row in reader:
+                stop_name = row["stop_name"].strip()
+
+                if stop_name:
+                    stops.append(stop_name)
+
+        return stops
+
+    except FileNotFoundError:
+        print(f"Error: {filename} was not found.")
+        return None
+
+    except OSError:
+        print(f"Error: {filename} could not be opened.")
+        return None
+
+
+# ============================================================
+# LOAD routes.csv AND CREATE NETWORK DICTIONARY
+# ============================================================
+
+def load_network(filename, stops):
+    """Load routes.csv and create the network dictionary."""
+
+    network = {}
+
+    # Create one dictionary entry for every stop.
+    for stop in stops:
+        network[stop] = []
+
+    required_columns = {
+        "route_name",
+        "stop_a",
+        "stop_b",
+        "distance_km"
+    }
+
+    try:
+        with open(filename, "r", newline="", encoding="utf-8") as file:
+            reader = csv.DictReader(file)
+
+            # Check the required routes.csv columns.
+            if (
+                reader.fieldnames is None
+                or not required_columns.issubset(reader.fieldnames)
+            ):
+                print(
+                    "Error: routes.csv must contain "
+                    "'route_name', 'stop_a', 'stop_b', "
+                    "and 'distance_km'."
+                )
+                return None
+
+            for row in reader:
+                route_name = row["route_name"].strip()
+                stop_a = row["stop_a"].strip()
+                stop_b = row["stop_b"].strip()
+
+                try:
+                    distance_km = float(row["distance_km"])
+
+                except ValueError:
+                    print(
+                        "Error: Invalid distance found "
+                        "in routes.csv."
+                    )
+                    return None
+
+                # Both stops must exist in stops.csv.
+                if stop_a not in network or stop_b not in network:
+                    print(
+                        f"Error: {stop_a} or {stop_b} "
+                        "is not listed in stops.csv."
+                    )
+                    return None
+
+                # Add the route to the network.
+                network[stop_a].append(
+                    (stop_b, distance_km, route_name)
+                )
+
+        return network
+
+    except FileNotFoundError:
+        print(f"Error: {filename} was not found.")
+        return None
+
+    except OSError:
+        print(f"Error: {filename} could not be opened.")
+        return None
 
 
 def get_valid_menu_choice():
@@ -123,6 +238,33 @@ def main():
     settings = get_group_settings(seed)
 
     display_start_screen(seed, settings)
+
+    # Load stops from stops.csv
+    stops = load_stops("data/stops.csv")
+
+    if stops is None:
+        print(
+            "PySakay cannot continue because "
+            "stops.csv could not be loaded."
+        )
+        return
+
+    # Load routes and build the network dictionary
+    network = load_network(
+        "data/routes.csv",
+        stops
+    )
+
+    if network is None:
+        print(
+            "PySakay cannot continue because "
+            "routes.csv could not be loaded."
+        )
+        return
+
+    print()
+    print("Stops and routes loaded successfully.")
+
     main_menu()
 
 
