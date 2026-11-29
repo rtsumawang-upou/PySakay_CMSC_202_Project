@@ -31,3 +31,6 @@ date,member_name,hours,what_i_did,functions_touched,problems_met
 2026-11-28,Marizen Simon,0.5,"Attended the weekly group meeting and discussed project updates and next tasks.","Weekly group meeting","None"
 2026-11-29,Marizen Simon,3.0,"Integrated and tested the first running version, v01, by connecting the recursive path finder with the stops and routes CSV loader and Main Menu. Verified the expected 15.0 km route, invalid origin, invalid destination, same origin and destination, return to Main Menu, and clean Exit. Created the v01 folder, version log, and shared-drive screenshot folder.","find_paths integration; display_paths; run_path_finder; main_menu; v01 versioning","None"
 2026-11-29,Jessamaine Tangoan,1.0,"Started drafting code for my assigned function","split_path_into_rides","None"
+2026-11-28,Jess David Doria,3.0,"Led the weekly sync, started drafting my code structure for my assigned function","save_trip_search,show_top_destinations","None"
+2026-11-29,Jess David Doria,3.0,"Reviewed the main.py and checked for any gaps, prepared the weekly report, revisited the team plan for alignment","None","None"
+
