@@ -170,6 +170,98 @@ def load_network(filename, stops):
         print(f"Error: {filename} could not be opened.")
         return None
 
+def find_paths(current, destination, network, visited, path):
+    """Recursively find all paths from current to destination."""
+
+    if current == destination:
+        return [path]
+
+    visited.append(current)
+    all_paths = []
+
+    for neighbor, distance, route_name in network.get(current, []):
+        if neighbor not in visited:
+            new_path = path.copy()
+
+            connection = {
+                "route_name": route_name,
+                "from_stop": current,
+                "to_stop": neighbor,
+                "distance_km": distance
+            }
+
+            new_path.append(connection)
+
+            results = find_paths(
+                neighbor,
+                destination,
+                network,
+                visited.copy(),
+                new_path
+            )
+
+            all_paths.extend(results)
+
+    return all_paths
+
+
+def display_paths(paths):
+    """Display the paths returned by the recursive path finder."""
+
+    if not paths:
+        print("No path found.")
+        return
+
+    print(f"{len(paths)} path(s) found.")
+
+    for path_number, path in enumerate(paths, start=1):
+        print()
+        print(f"Path {path_number}:")
+
+        total_distance = 0
+
+        for connection in path:
+            print(
+                f"{connection['from_stop']} -> "
+                f"{connection['to_stop']} "
+                f"({connection['route_name']}, "
+                f"{connection['distance_km']} km)"
+            )
+            total_distance += connection["distance_km"]
+
+        print(f"Total distance: {total_distance:.1f} km")
+
+
+def run_path_finder(network):
+    """Ask for an origin and destination and display possible paths."""
+
+    print()
+    print("Find a Route")
+
+    origin = input("Enter origin: ").strip()
+    destination = input("Enter destination: ").strip()
+
+    if origin not in network:
+        print("Origin was not found in the network.")
+        return
+
+    if destination not in network:
+        print("Destination was not found in the network.")
+        return
+
+    if origin == destination:
+        print("Origin and destination must be different.")
+        return
+
+    paths = find_paths(
+        origin,
+        destination,
+        network,
+        [],
+        []
+    )
+
+    display_paths(paths)
 
 def get_valid_menu_choice():
     """Keep asking until the user enters a whole number from 1 to 5."""
@@ -194,7 +286,7 @@ def get_valid_menu_choice():
         return choice
 
 
-def main_menu():
+def main_menu(network):
     """Display the main menu and repeat until the user chooses Exit."""
 
     running = True
@@ -211,8 +303,7 @@ def main_menu():
         menu_choice = get_valid_menu_choice()
 
         if menu_choice == 1:
-            # Replace with the Find a Route function later.
-            print("Find a Route selected.")
+            run_path_finder(network)
 
         elif menu_choice == 2:
             # Replace with the View All Stops function later.
@@ -240,7 +331,7 @@ def main():
     display_start_screen(seed, settings)
 
     # Load stops from stops.csv
-    stops = load_stops("data/stops.csv")
+    stops = load_stops("Data/stops.csv")
 
     if stops is None:
         print(
@@ -251,7 +342,7 @@ def main():
 
     # Load routes and build the network dictionary
     network = load_network(
-        "data/routes.csv",
+        "Data/routes.csv",
         stops
     )
 
@@ -265,7 +356,7 @@ def main():
     print()
     print("Stops and routes loaded successfully.")
 
-    main_menu()
+    main_menu(network)
 
 
 if __name__ == "__main__":
