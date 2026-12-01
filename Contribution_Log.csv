@@ -33,4 +33,5 @@ date,member_name,hours,what_i_did,functions_touched,problems_met
 2026-11-29,Jessamaine Tangoan,1.0,"Started drafting code for my assigned function","split_path_into_rides","None"
 2026-11-28,Jess David Doria,3.0,"Led the weekly sync, started drafting my code structure for my assigned function","save_trip_search,show_top_destinations","None"
 2026-11-29,Jess David Doria,3.0,"Reviewed the main.py and checked for any gaps, prepared the weekly report, revisited the team plan for alignment","None","None"
-
+2026-11-30,Kristel Hernandez,2.0,"Continued working on the assigned Administrative Functions of the PySakay project by developing admin.py. to manage stops and route segments","None","None"
+2026-12-1,Kristel Hernandez,1.0,"Implemented functions for adding and removing stops, adding and removing route segments, and providing an administrative menu;","None","None"
