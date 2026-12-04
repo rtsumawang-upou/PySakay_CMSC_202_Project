@@ -10,10 +10,6 @@ import os
 from decimal import Decimal, InvalidOperation
 
 
-# ============================================================
-# CSV FILE LOCATIONS
-# ============================================================
-
 DATA_FOLDER = os.path.join(os.path.dirname(os.path.abspath(__file__)), "Data")
 
 STOPS_FILE = os.path.join(DATA_FOLDER, "stops.csv")
@@ -51,10 +47,8 @@ def save_stops(stops):
             writer.writerow([stop])
 
 
-# ============================================================
-# LOAD AND SAVE ROUTES
-# ============================================================
 
+# LOAD AND SAVE ROUTES
 def load_routes():
     """Load route records from routes.csv."""
 
@@ -97,10 +91,8 @@ def save_routes(routes):
         writer.writerows(routes)
 
 
-# ============================================================
-# ADD STOP
-# ============================================================
 
+# ADD STOP
 def add_stop():
     """Add a new stop after checking for duplicates."""
 
@@ -127,10 +119,8 @@ def add_stop():
         print(f"Unable to add stop: {error}")
 
 
-# ============================================================
-# REMOVE STOP AND CONNECTED ROUTE SEGMENTS
-# ============================================================
 
+# REMOVE STOP AND CONNECTED ROUTE SEGMENTS
 def remove_stop():
     """Remove a stop and all route segments connected to it."""
 
@@ -179,10 +169,8 @@ def remove_stop():
         print(f"Unable to remove stop: {error}")
 
 
-# ============================================================
-# VALIDATE DISTANCE
-# ============================================================
 
+# VALIDATE DISTANCE
 def get_valid_distance():
     """Accept a positive distance with at most one decimal place."""
 
@@ -212,10 +200,8 @@ def get_valid_distance():
             print("Invalid input. Please enter a numeric distance.")
 
 
-# ============================================================
-# ADD ONE-WAY OR TWO-WAY ROUTE SEGMENT
-# ============================================================
 
+# ADD ONE-WAY OR TWO-WAY ROUTE SEGMENT
 def add_segment():
     """Add a one-way or two-way route connection."""
 
@@ -311,10 +297,7 @@ def add_segment():
         print(f"Unable to add route segment: {error}")
 
 
-# ============================================================
 # REMOVE ROUTE SEGMENT
-# ============================================================
-
 def remove_segment():
     """Remove a selected route segment and its reverse, if present."""
 
@@ -371,10 +354,7 @@ def remove_segment():
         print(f"Unable to remove route segment: {error}")
 
 
-# ============================================================
 # ADMIN MENU
-# ============================================================
-
 def admin_menu():
     """Display the Admin Mode menu."""
 
@@ -408,9 +388,6 @@ def admin_menu():
             print("Invalid choice. Please enter a number from 1 to 5.")
 
 
-# ============================================================
 # RUN ADMIN MODE INDEPENDENTLY FOR TESTING
-# ============================================================
-
 if __name__ == "__main__":
     admin_menu()
