@@ -14,6 +14,7 @@ from network import load_stops, load_network
 from path_finder import find_paths
 from trip_history import show_top_destinations
 from admin import admin_menu
+from route_finder import run_route_finder
 
 
 def display_paths(paths):
@@ -91,7 +92,7 @@ def main_menu(network):
         menu_choice = get_valid_menu_choice()
 
         if menu_choice == 1:
-            run_path_finder(network)
+            run_route_finder(network)
 
         elif menu_choice == 2:
             # Replace with the View All Stops function later.
