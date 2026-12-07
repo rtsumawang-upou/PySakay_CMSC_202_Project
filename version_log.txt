@@ -1,11 +1,60 @@
-v01 | 2026-11-28 | First running integrated version.
+============================================================
+PySakay - Para Po! Jeepney Route Finder
+CMSC 202 - Group 12
+VERSION LOG
+============================================================
 
-v01 | 2026-11-28 | Marizen Simon | Integrated and tested the program components, including the group settings, start screen, input validation, Main Menu loop, CSV loader, and recursive path finder.
+VERSION v01 - FIRST RUNNING INTEGRATED VERSION
+------------------------------------------------------------
 
-v01 | 2026-11-28 | Blessed Valencia | Added the stops and routes CSV loader and created the network dictionary from the route data.
+v01 | 2026-11-28 | Marizen Simon | Integrated the group settings, start screen, input validation, Main Menu, CSV loader, and recursive path finder.
 
-v01 | 2026-11-28 | Jethneil Joem Calayan | Created the recursive path finder that searches for possible routes between an origin and destination.
+v01 | 2026-11-28 | Blessed Valencia | Developed the stops/routes CSV loader and network dictionary.
 
-v01 | 2026-12-04 | Jessamaine H. Tangoan | Created the ride grouping function (split_path_into_rides in rides.py) that groups consecutive segments of the same route into rides, counts transfers, and returns each ride's distance for the fare calculation.
+v01 | 2026-11-28 | Jethneil Joem Calayan | Developed the recursive path-finding function.
 
-v01 | 2026-12-07 | Romilton Sumawang | Added fare.py: calculate_path_fare_and_breakdown() computes the fare of each ride in a path (partial km rounded up, discount per ride) and returns the total fare and breakdown, or -1 on invalid input.
+
+============================================================
+VERSION v02 - MODULAR DEVELOPMENT AND INTEGRATION
+Status: In Progress
+============================================================
+
+v02 | 2026-12-01 | Kristel Hernandez | Developed admin.py for managing stops and route segments, including input validation.
+
+v02 | 2026-12-03 | Jess David Doria | Completed trip_history.py and provided integration instructions.
+
+v02 | 2026-12-03 | Kristel Hernandez | Updated README.md with project information, features, structure, and execution instructions.
+
+v02 | 2026-12-04 | Lea Valdez | Developed the initial route_finder.py functions for trip validation, distance calculation, route ranking, and Top 3 display.
+
+v02 | 2026-12-04 | Blessed Valencia | Reviewed network.py requirements and updated the data-folder naming convention.
+
+v02 | 2026-12-04 | Jessamaine H. Tangoan | Created rides.py for ride grouping, transfer counting, and ride-distance calculation.
+
+v02 | 2026-12-06 | Jethneil Joem Calayan | Finalized path_finder.py and provided integration notes and sample tests.
+
+v02 | 2026-12-06 | Marizen Simon | Modularized settings.py, improved the start screen, and integrated Admin Mode and Most Searched Destinations into main.py.
+
+v02 | 2026-12-06 | Marizen Simon | Integrated network.py and path_finder.py into main.py, removed duplicate functions, and verified the 15.0 km route test.
+
+v02 | 2026-12-07 | Romilton Sumawang | Added fare.py for per-ride fare calculation, discounts, fare breakdowns, and input validation.
+
+v02 | 2026-12-07 | Romilton Sumawang | Prepared the Fare Integration Guide documenting the required module interfaces.
+
+v02 | 2026-12-07 | Marizen Simon | Integrated the updated Find a Route workflow into main.py and tested regular and discounted fares, transfer counting, route selection, input validation, and trip-history saving.
+
+v02 | 2026-12-07 | Marizen Simon | Implemented View All Stops in main.py and verified that all 19 available stops display correctly.
+
+
+============================================================
+PENDING v02 ITEMS
+============================================================
+
+- Add ranking preferences: cheapest fare, shortest distance,
+  and fewest transfers, including required tie-breakers.
+- Add the option to skip route selection and trip-history saving.
+- Complete final integration and regression testing.
+- Create and test the versions/v02 snapshot.
+- Capture v02 screenshots.
+
+============================================================
