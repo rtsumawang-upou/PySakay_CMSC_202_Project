@@ -7,3 +7,5 @@ v01 | 2026-11-28 | Blessed Valencia | Added the stops and routes CSV loader and 
 v01 | 2026-11-28 | Jethneil Joem Calayan | Created the recursive path finder that searches for possible routes between an origin and destination.
 
 v01 | 2026-12-04 | Jessamaine H. Tangoan | Created the ride grouping function (split_path_into_rides in rides.py) that groups consecutive segments of the same route into rides, counts transfers, and returns each ride's distance for the fare calculation.
+
+v01 | 2026-12-07 | Romilton Sumawang | Added fare.py: calculate_path_fare_and_breakdown() computes the fare of each ride in a path (partial km rounded up, discount per ride) and returns the total fare and breakdown, or -1 on invalid input.
