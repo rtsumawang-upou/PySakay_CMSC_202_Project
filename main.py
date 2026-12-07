@@ -75,7 +75,7 @@ def run_path_finder(network):
 
     display_paths(paths)
 
-def main_menu(network):
+def main_menu(network, stops):
     """Display the main menu and repeat until the user chooses Exit."""
 
     running = True
@@ -95,8 +95,12 @@ def main_menu(network):
             run_route_finder(network)
 
         elif menu_choice == 2:
-            # Replace with the View All Stops function later.
-            print("View All Stops selected.")
+            print("\n===== AVAILABLE JEEPNEY STOPS =====")
+
+            for number, stop in enumerate(stops, start=1):
+                print(f"{number}. {stop}")
+
+            print(f"\nTotal Stops: {len(stops)}")
 
         elif menu_choice == 3:
             admin_menu()
@@ -141,7 +145,7 @@ def main():
     print()
     print("Stops and routes loaded successfully.")
 
-    main_menu(network)
+    main_menu(network, stops)
 
 
 if __name__ == "__main__":
