@@ -7,7 +7,7 @@ import csv
 import os
 from datetime import date
 
-HISTORY_FILE = "Data/trip_history.csv"
+HISTORY_FILE = "data/trip_history.csv"
 
 #Author: Jess David A. Doria
 def save_trip_search(origin, destination, selected_path, total_fare):
