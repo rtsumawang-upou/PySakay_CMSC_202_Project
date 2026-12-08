@@ -1,11 +1,10 @@
-============================================================
-PySakay - Para Po! Jeepney Route Finder
+# PySakay - Para Po! Jeepney Route Finder
 CMSC 202 - Group 12
-VERSION LOG
-============================================================
 
-VERSION v01 - FIRST RUNNING INTEGRATED VERSION
-------------------------------------------------------------
+# VERSION LOG
+
+## VERSION v01 - FIRST RUNNING INTEGRATED VERSION
+**Status: Completed**
 
 v01 | 2026-11-28 | Marizen Simon | Integrated the group settings, start screen, input validation, Main Menu, CSV loader, and recursive path finder.
 
@@ -13,11 +12,11 @@ v01 | 2026-11-28 | Blessed Valencia | Developed the stops/routes CSV loader and 
 
 v01 | 2026-11-28 | Jethneil Joem Calayan | Developed the recursive path-finding function.
 
+---
 
-============================================================
-VERSION v02 - MODULAR DEVELOPMENT AND INTEGRATION
-Status: In Progress
-============================================================
+## VERSION v02 - INITIAL MODULARIZATION
+**Status: Completed and Tested**  
+**Git Commit: 1bf0343**
 
 v02 | 2026-12-01 | Kristel Hernandez | Developed admin.py for managing stops and route segments, including input validation.
 
@@ -31,30 +30,77 @@ v02 | 2026-12-04 | Blessed Valencia | Reviewed network.py requirements and updat
 
 v02 | 2026-12-04 | Jessamaine H. Tangoan | Created rides.py for ride grouping, transfer counting, and ride-distance calculation.
 
-v02 | 2026-12-06 | Jethneil Joem Calayan | Finalized path_finder.py and provided integration notes and sample tests.
+v02 | 2026-12-06 | Marizen Simon | Modularized settings.py, improved the start screen with member roles and fare rules, and integrated Admin Mode and Most Searched Destinations into main.py.
 
-v02 | 2026-12-06 | Marizen Simon | Modularized settings.py, improved the start screen, and integrated Admin Mode and Most Searched Destinations into main.py.
+**Milestone:** The program runs with modular settings, Admin Mode, and Most Searched Destinations. CSV loading and recursive path finding remain in main.py.
 
-v02 | 2026-12-06 | Marizen Simon | Integrated network.py and path_finder.py into main.py, removed duplicate functions, and verified the 15.0 km route test.
+**Testing:** Startup, CSV loading, recursive route finding, Admin Mode navigation, Most Searched Destinations, and Exit passed.
 
-v02 | 2026-12-07 | Romilton Sumawang | Added fare.py for per-ride fare calculation, discounts, fare breakdowns, and input validation.
+---
 
-v02 | 2026-12-07 | Romilton Sumawang | Prepared the Fare Integration Guide documenting the required module interfaces.
+## VERSION v03 - CORE MODULE INTEGRATION
+**Status: Completed and Tested**  
+**Git Commit: 0787d85**
 
-v02 | 2026-12-07 | Marizen Simon | Integrated the updated Find a Route workflow into main.py and tested regular and discounted fares, transfer counting, route selection, input validation, and trip-history saving.
+v03 | 2026-12-06 | Jethneil Joem Calayan | Finalized path_finder.py and provided integration notes and sample tests.
 
-v02 | 2026-12-07 | Marizen Simon | Implemented View All Stops in main.py and verified that all 19 available stops display correctly.
+v03 | 2026-12-06 | Marizen Simon | Integrated network.py and path_finder.py into main.py, removed duplicate functions, and verified the 15.0 km route test.
 
+**Milestone:** Network loading and recursive path finding are handled by their dedicated modules.
 
-============================================================
-PENDING v02 ITEMS
-============================================================
+**Testing:** Startup, CSV loading, 15.0 km recursive route, Admin Mode navigation, Most Searched Destinations, and Exit passed.
 
-- Add ranking preferences: cheapest fare, shortest distance,
-  and fewest transfers, including required tie-breakers.
-- Add the option to skip route selection and trip-history saving.
-- Complete final integration and regression testing.
-- Create and test the versions/v02 snapshot.
-- Capture v02 screenshots.
+---
 
-============================================================
+## VERSION v04 - FARE CALCULATION MODULE
+**Status: Completed and Tested**  
+**Git Commit: 5bd4d8c**
+
+v04 | 2026-12-07 | Romilton Sumawang | Developed fare.py for regular and discounted fares, transfer fares, fare breakdowns, and input validation.
+
+v04 | 2026-12-07 | Romilton Sumawang | Prepared the Fare Integration Guide documenting the required module interfaces.
+
+**Milestone:** The fare-calculation module is available and independently tested. The complete Find a Route fare workflow is not yet connected to Main Menu Option 1.
+
+**Testing:** All seven fare self-tests passed. Startup, CSV loading, recursive route finding, Admin Mode navigation, Most Searched Destinations, and Exit also passed.
+
+---
+
+## VERSION v05 - INTEGRATED ROUTE WORKFLOW
+**Status: Completed and Tested with Known Limitations**  
+**Git Commit: 947ca95**
+
+v05 | 2026-12-07 | Lea Valdez | Updated route_finder.py to connect route finding, passenger selection, ride segmentation, fare calculation, route selection, and trip-history saving.
+
+v05 | 2026-12-07 | Marizen Simon | Integrated the updated Find a Route workflow into main.py and tested regular and discounted fares, transfer counting, route selection, input validation, and trip-history saving.
+
+v05 | 2026-12-07 | Marizen Simon | Implemented View All Stops in main.py and verified that all 19 available stops display correctly.
+
+**Milestone:** All five Main Menu options are functional at their tested level. Find a Route supports regular and discounted fares, transfers, route selection, and trip-history saving.
+
+**Testing:**
+- Regular 15.0 km route: PHP 39.00
+- Student discounted route: PHP 33.15
+- Transfer route: 11.5 km, 2 rides, 1 transfer, PHP 44.00
+- View All Stops: 19 stops displayed
+- Admin Mode navigation: Passed
+- Most Searched Destinations: Passed
+- Trip-history saving: Passed
+- Clean Exit: Passed
+
+### Known Limitations
+
+- Ranking-preference selection for cheapest fare, shortest distance, and fewest transfers still requires completion and testing.
+- The option to skip route selection and trip-history saving still requires completion and testing.
+
+These items will be addressed in a subsequent tested update.
+
+---
+
+## VERSION HISTORY NOTES
+
+- v01 is the original first running integrated version.
+- v02 through v05 were reconstructed from historical Git commits and tested independently.
+- Each version preserves the functionality available at its corresponding development milestone.
+- Individual contribution dates are retained for attribution.
+- Later improvements will be recorded separately after implementation and regression testing.

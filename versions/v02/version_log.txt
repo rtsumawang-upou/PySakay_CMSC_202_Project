@@ -1,0 +1,9 @@
+v01 | 2026-11-28 | First running integrated version.
+
+v01 | 2026-11-28 | Marizen Simon | Integrated and tested the program components, including the group settings, start screen, input validation, Main Menu loop, CSV loader, and recursive path finder.
+
+v01 | 2026-11-28 | Blessed Valencia | Added the stops and routes CSV loader and created the network dictionary from the route data.
+
+v01 | 2026-11-28 | Jethneil Joem Calayan | Created the recursive path finder that searches for possible routes between an origin and destination.
+
+v01 | 2026-12-04 | Jessamaine H. Tangoan | Created the ride grouping function (split_path_into_rides in rides.py) that groups consecutive segments of the same route into rides, counts transfers, and returns each ride's distance for the fare calculation.
