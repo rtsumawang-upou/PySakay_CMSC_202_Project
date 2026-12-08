@@ -141,7 +141,7 @@ def calculate_path_fare_and_breakdown(list_of_ride_distances, is_discounted, set
         if distance <= base_distance:
             ride_regular_fare = float(base_fare)
             breakdown.append(
-                f"Ride {ride_number} ({distance:.1f} km): Base fare P{base_fare:.2f}"
+                f"Ride {ride_number} ({distance:.1f} km): Base fare PHP {base_fare:.2f}"
             )
         else:
             # Round again so the extra distance stays clean for math.ceil and display
@@ -154,8 +154,8 @@ def calculate_path_fare_and_breakdown(list_of_ride_distances, is_discounted, set
             breakdown.append(
                 f"Ride {ride_number} ({distance:.1f} km): {extra_distance:.1f} extra km "
                 f"counted as {payable_extra_km} km. "
-                f"P{base_fare:.2f} + ({payable_extra_km} * P{extra_km_rate:.2f}) = "
-                f"P{ride_regular_fare:.2f}"
+                f"PHP {base_fare:.2f} + ({payable_extra_km} * PHP {extra_km_rate:.2f}) = "
+                f"PHP {ride_regular_fare:.2f}"
             )
 
         # Apply the discount per ride if needed, then round to 2 decimal places
@@ -164,8 +164,8 @@ def calculate_path_fare_and_breakdown(list_of_ride_distances, is_discounted, set
             discount_amount = ride_regular_fare * discount_rate
             final_ride_fare = round(ride_regular_fare - discount_amount, 2)
             breakdown.append(
-                f"   -> Discount applied: P{ride_regular_fare:.2f} "
-                f"less {discount_rate * 100:.0f}% = P{final_ride_fare:.2f}"
+                f"   -> Discount applied: PHP {ride_regular_fare:.2f} "
+                f"less {discount_rate * 100:.0f}% = PHP {final_ride_fare:.2f}"
             )
         else:
             final_ride_fare = round(ride_regular_fare, 2)
@@ -176,7 +176,7 @@ def calculate_path_fare_and_breakdown(list_of_ride_distances, is_discounted, set
     # Step 4: Wrap up the final total and return the result dictionary
     total_path_fare = round(total_path_fare, 2)
     breakdown.append("--------------------------------")
-    breakdown.append(f"Total Path Fare: P{total_path_fare:.2f}")
+    breakdown.append(f"Total Path Fare: PHP {total_path_fare:.2f}")
 
     return {
         "total_fare": total_path_fare,
