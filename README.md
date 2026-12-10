@@ -15,25 +15,33 @@ It also includes an Administrative Mode for managing stops and route connections
 
 4. Group Members and Responsibilities
 
-Member	Assigned Module / Responsibility
+   Member	Assigned Module / Responsibility
 
-Marizen Simon	Main Program and Settings (main.py, settings.py)
 
-Jess David Doria	Trip History (trip_history.py)
+   Marizen Simon	Main Program and Settings (main.py, settings.py)
 
-Blessed Valencia	Network Management (network.py)
 
-Lea Valdez	Route Finder (route_finder.py)
+   Jess David Doria	Trip History (trip_history.py)
 
-Kristel Hernandez	Administrative Functions (admin.py)
 
-Jethneil Joem Calayan	Path Finder (path_finder.py)
+   Blessed Valencia	Network Management (network.py)
 
-Romilton Sumawang	Fare Calculation (fare.py)
 
-Jessamaine Tangoan	Ride Grouping and Transfers (rides.py)
+   Lea Valdez	Route Finder (route_finder.py)
 
-5. Computed Fare Settings
+
+   Kristel Hernandez	Administrative Functions (admin.py)
+
+
+   Jethneil Joem Calayan	Path Finder (path_finder.py)
+
+
+   Romilton Sumawang	Fare Calculation (fare.py)
+
+
+   Jessamaine Tangoan	Ride Grouping and Transfers (rides.py)
+
+6. Computed Fare Settings
 
    •	Base Fare: ₱15.00
 
