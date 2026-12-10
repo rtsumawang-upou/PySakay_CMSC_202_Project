@@ -41,7 +41,7 @@ It also includes an Administrative Mode for managing stops and route connections
 
    Jessamaine Tangoan	Ride Grouping and Transfers (rides.py)
 
-6. Computed Fare Settings
+5. Computed Fare Settings
 
    •	Base Fare: ₱15.00
 
@@ -51,39 +51,66 @@ It also includes an Administrative Mode for managing stops and route connections
 
    •	Passenger Discount: 15%
 
-7. Main Features
+6. Main Features
+
    •	Find a Route – Allows users to enter their origin and destination and view possible paths.
+
    •	View All Stops – Displays the available stops in the system.
+
    •	Admin Mode – Allows administrators to add and remove stops and route segments.
+
    •	Most Searched Destinations – Displays the five most frequently searched destinations.
+
    •	Exit – Closes the application.
 
-8. Administrative Functions
-The Admin Mode includes the following operations:
+7. Administrative Functions
+
+   The Admin Mode includes the following operations:
+   
    •	Add new stops while checking for duplicate entries.
+   
    •	Remove existing stops and automatically remove connected route segments.
+   
    •	Add one-way or two-way route segments.
+   
    •	Validate route distances greater than 0 km with one decimal place.
+   
    •	Remove existing route segments.
+   
    •	Save updated stop and route records to the corresponding CSV files.
 
 9. Project Requirements Checklist
-The following items should be checked against the final submitted version:
+
+   The following items should be checked against the final submitted version:
+
    •	Main menu and program navigation
+
    •	Load stops and route data from CSV files
+
    •	Find possible paths between an origin and destination
+
    •	Display available stops
+
    •	Calculate fares and passenger discounts
+
    •	Identify rides and transfers
+
    •	Display the three recommended route options
+
    •	Save trip search history
+
    •	Display the five most searched destinations
+
    •	Add and remove stops through Admin Mode
+
    •	Add and remove one-way and two-way route segments
+
    •	Validate user inputs and distances
+
    •	Handle invalid inputs and missing data files
 
 10. Technologies Used
+
    •	Python 3
    
    •	CSV file handling
@@ -91,13 +118,17 @@ The following items should be checked against the final submitted version:
    •	Python Standard Library
 
 11. How to Run
+
    •	Clone or download the project repository.
+   
    •	Open the project folder in your terminal.
+   
    •	Make sure the Data folder contains the required CSV files.
+   
    •	Run the application:
       python3 main.py
 
-12. Project Structure
+13. Project Structure
 PySakay_CMSC_202_Project/
 │
 ├── README.txt
@@ -121,11 +152,11 @@ PySakay_CMSC_202_Project/
 ├── Contribution_Log.csv
 └── version_log.txt
 
-13. AI Use Disclosure
+14. AI Use Disclosure
 The group used ChatGPT (OpenAI) as a supporting tool during the development of PySakay. It assisted the group in understanding programming concepts, reviewing code, troubleshooting errors, and preparing project documentation.
 The members are responsible for understanding, testing, and verifying their respective contributions and the final program.
 
-14. Demonstration Video
+15. Demonstration Video
 YouTube Link: 
 The demonstration video presents the PySakay system, its main features, and the contributions of the group members.
 
