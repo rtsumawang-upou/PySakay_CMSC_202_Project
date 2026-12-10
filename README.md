@@ -60,17 +60,19 @@ The following items should be checked against the final submitted version:
 
 8. Technologies Used
    •	Python 3
+   
    •	CSV file handling
+   
    •	Python Standard Library
 
-9. How to Run
+10. How to Run
    •	Clone or download the project repository.
    •	Open the project folder in your terminal.
    •	Make sure the Data folder contains the required CSV files.
    •	Run the application:
       python3 main.py
 
-10. Project Structure
+11. Project Structure
 PySakay_CMSC_202_Project/
 │
 ├── README.txt
@@ -94,11 +96,11 @@ PySakay_CMSC_202_Project/
 ├── Contribution_Log.csv
 └── version_log.txt
 
-11. AI Use Disclosure
+12. AI Use Disclosure
 The group used ChatGPT (OpenAI) as a supporting tool during the development of PySakay. It assisted the group in understanding programming concepts, reviewing code, troubleshooting errors, and preparing project documentation.
 The members are responsible for understanding, testing, and verifying their respective contributions and the final program.
 
-12. Demonstration Video
+13. Demonstration Video
 YouTube Link: 
 The demonstration video presents the PySakay system, its main features, and the contributions of the group members.
 
