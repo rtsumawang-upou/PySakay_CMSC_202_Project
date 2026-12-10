@@ -176,9 +176,9 @@ PySakay_CMSC_202_Project/
 
 11. AI Use Disclosure
 
-The group used ChatGPT (OpenAI) as a supporting tool during the development of PySakay. It assisted the group in understanding programming concepts, reviewing code, troubleshooting errors, and preparing project documentation.
+The group used AI-assisted tools, specifically ChatGPT (OpenAI) and Claude (Anthropic), as supporting tools during the development of PySakay. These tools assisted the members in understanding programming concepts, reviewing code, troubleshooting errors, improving program functionality, and preparing project documentation.
 
-The members are responsible for understanding, testing, and verifying their respective contributions and the final program.
+All group members are responsible for understanding, reviewing, testing, and verifying their respective contributions and the final program. The AI-generated suggestions and outputs were evaluated and modified as necessary to ensure their accuracy and suitability for the project.
 
 12. Demonstration Video
 
