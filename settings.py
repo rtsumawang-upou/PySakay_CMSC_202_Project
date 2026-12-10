@@ -123,7 +123,7 @@ def get_valid_menu_choice():
             print("Invalid input. Please enter a number from 1 to 5.")
             continue
 
-        if not choice.isdigit():
+        if not choice.isascii() or not choice.isdigit():
             print("Invalid input. Please enter a whole number from 1 to 5.")
             continue
 

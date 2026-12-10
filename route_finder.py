@@ -85,10 +85,40 @@ def get_route_distance(route):
     return route["total_distance"]
 
 
-def rank_routes(routes):
-    """Rank routes from shortest to longest."""
+def rank_routes(routes, sort_choice):
+    """Rank routes based on the user's selected preference."""
 
-    return sorted(routes, key=get_route_distance)
+    if sort_choice == "1":
+        return sorted(
+            routes,
+            key=lambda route: (
+                route["total_fare"],
+                route["total_distance"],
+                route["transfers"]
+            )
+        )
+
+    elif sort_choice == "2":
+        return sorted(
+            routes,
+            key=lambda route: (
+                route["total_distance"],
+                route["total_fare"],
+                route["transfers"]
+            )
+        )
+
+    elif sort_choice == "3":
+        return sorted(
+            routes,
+            key=lambda route: (
+                route["transfers"],
+                route["total_distance"],
+                route["total_fare"]
+            )
+        )
+
+    return routes
 
 
 def process_routes(paths, is_discounted, settings):
@@ -131,8 +161,26 @@ def process_routes(paths, is_discounted, settings):
     return processed_routes
 
 
+def get_sort_choice():
+    """Ask the user how they want the routes ranked."""
+
+    print("\n===== SORT ROUTES =====")
+    print("1. Cheapest Fare")
+    print("2. Shortest Distance")
+    print("3. Fewest Transfers")
+
+    while True:
+        choice = input("Choose sorting preference (1-3): ").strip()
+
+        if choice in ["1", "2", "3"]:
+            return choice
+
+        print("Invalid choice. Please select from 1 to 3.")
+
+
+
 def display_top_routes(routes):
-    """Display the three shortest routes with their details."""
+    """Display the three highest-ranked routes with their details."""
 
     if not routes:
         print("\nNo route found.")
@@ -160,8 +208,9 @@ def display_top_routes(routes):
             )
 
 
+
 def select_route(routes):
-    """Ask the user to select one of the displayed routes."""
+    """Ask the user to select a route or skip the selection."""
 
     top_routes = routes[:3]
 
@@ -169,19 +218,23 @@ def select_route(routes):
         return None
 
     print("\n===== SELECT A ROUTE =====")
+    print("0. Skip route selection")
 
     while True:
         choice = input(
-            f"Select a route (1-{len(top_routes)}): "
+            f"Select a route (0-{len(top_routes)}): "
         ).strip()
 
-        if choice.isdigit():
+        if choice == "0":
+            print("Route selection skipped.")
+            return None
+
+        if choice in [str(number) for number in range(1, len(top_routes) + 1)]:
             route_number = int(choice)
+            return top_routes[route_number - 1]
 
-            if 1 <= route_number <= len(top_routes):
-                return top_routes[route_number - 1]
+        print("Invalid choice. Please select an available route or enter 0 to skip.")
 
-        print("Invalid choice. Please select an available route.")
 
 
 def display_fare_breakdown(route):
@@ -216,7 +269,8 @@ def run_route_finder(network):
         print("\nUnable to process the available routes.")
         return None
 
-    ranked_routes = rank_routes(routes)
+    sort_choice = get_sort_choice()
+    ranked_routes = rank_routes(routes, sort_choice)
 
     display_top_routes(ranked_routes)
 
