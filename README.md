@@ -128,35 +128,61 @@ It also includes an Administrative Mode for managing stops and route connections
    •	Run the application:
       python3 main.py
 
-13. Project Structure
+12. Project Structure
+
 PySakay_CMSC_202_Project/
+
 │
+
 ├── README.txt
+
 ├── main.py
+
 ├── admin.py
+
 ├── network.py
+
 ├── settings.py
+
 ├── trip_history.py
+
 ├── route_finder.py
+
 ├── path_finder.py
+
 ├── fare.py
+
 ├── rides.py
+
 │
+
 ├── Data/
+
 │   ├── stops.csv
+
 │   ├── routes.csv
+
 │   └── trip_history.csv
+
 │
+
 ├── sample_outputs/
+
 ├── versions/
+
 ├── Contribution_Log.csv
+
 └── version_log.txt
 
-14. AI Use Disclosure
+13. AI Use Disclosure
+
 The group used ChatGPT (OpenAI) as a supporting tool during the development of PySakay. It assisted the group in understanding programming concepts, reviewing code, troubleshooting errors, and preparing project documentation.
+
 The members are responsible for understanding, testing, and verifying their respective contributions and the final program.
 
-15. Demonstration Video
+14. Demonstration Video
+
 YouTube Link: 
+
 The demonstration video presents the PySakay system, its main features, and the contributions of the group members.
 
