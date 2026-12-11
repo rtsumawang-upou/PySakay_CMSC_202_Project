@@ -8,15 +8,43 @@ import math
 
 REQUIRED_KEYS = ("route_name", "from_stop", "to_stop", "distance_km")
 
-
+# Author: Jessamaine H. Tangoan
 def _error(message):
+    """Create a standard error result for an invalid path.
+
+    Parameters:
+        message: Error message describing the problem.
+
+    Returns:
+        A dictionary containing empty rides, empty ride
+        distances, -1 transfers, and the error message.
+    """
     return {"rides": [], "transfers": -1, "ride_distances": [], "error": message}
 
+# Author: Jessamaine H. Tangoan
 def _is_number(value):
+    """Check if a value is an integer or a float.
+
+    Parameters:
+        value: Value to be checked.
+
+    Returns:
+        True if the value is an integer or float.
+        False otherwise, including Boolean values.
+    """
     return isinstance(value, (int, float)) and not isinstance(value, bool)
 
+# Author: Jessamaine H. Tangoan
 def _validate(path):
-    """Return an error message, or None if the path is valid."""
+    """Check if all segments in the path contain valid data.
+
+    Parameters:
+        path: List of route segment dictionaries.
+
+    Returns:
+        An error message if a segment contains missing
+        or invalid data. None if all segments are valid.
+    """
     for seg in path:
         if not isinstance(seg, dict) or any(k not in seg for k in REQUIRED_KEYS):
             return "ERROR: Segment is missing required data."
@@ -30,8 +58,17 @@ def _validate(path):
             return "ERROR: Invalid segment distance."
     return None
 
-
+# Author: Jessamaine H. Tangoan
 def _new_ride(seg):
+    """Create a new ride using the given route segment.
+
+    Parameters:
+        seg: Dictionary containing the route segment details.
+
+    Returns:
+        A dictionary containing the route name, starting
+        stop, ending stop, distance, and segment count.
+    """
     return {
         "route_name": seg["route_name"],
         "start_stop": seg["from_stop"],
@@ -40,13 +77,24 @@ def _new_ride(seg):
         "segment_count": 1,
     }
 
-
+# Author: Jessamaine H. Tangoan
 def split_path_into_rides(path):
-    """Group consecutive segments of the same route into rides.
+    """Group consecutive segments of the same route into rides
+    and calculate the number of transfers.
 
-    Returns {"rides": [...], "transfers": int, "ride_distances": [...]}.
-    On invalid input, returns transfers = -1 and an "error" message.
-    An empty path is not an error: it returns no rides and 0 transfers.
+    Parameters:
+        path: List of route segment dictionaries returned
+            by the recursive path finder.
+
+    Returns:
+        A dictionary containing the grouped rides, number
+        of transfers, and distance of each ride.
+
+        If the input is invalid, returns -1 transfers
+        and an error message.
+
+        If the path is empty, returns no rides and
+        0 transfers.
     """
     # 1. Validate input
     if not isinstance(path, list): 
