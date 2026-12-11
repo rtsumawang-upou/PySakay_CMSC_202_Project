@@ -96,6 +96,73 @@ v05 | 2026-12-07 | Marizen Simon | Implemented View All Stops in main.py and ver
 These items will be addressed in a subsequent tested update.
 
 ---
+## VERSION v06 - ROUTE RANKING, DOCUMENTATION, AND FINAL FIXES
+**Status: Completed and Tested**  
+**Git Commit: 2efe008**
+
+v06 | 2026-12-08 | Jess David Doria | Changed the trip-history file path in trip_history.py from "Data/" to "data/" to match the project folder.
+
+v06 | 2026-12-08 | Romilton Sumawang | Changed the currency label in the fare.py breakdown from "P" to "PHP".
+
+v06 | 2026-12-10 | Lea Valdez | Updated route_finder.py to rank routes by cheapest fare, shortest distance, or fewest transfers, show the top 3, and allow 0 to skip route selection.
+
+v06 | 2026-12-10 | Lea Valdez | Updated menu input validation in settings.py so non-standard digits such as "²" are rejected.
+
+v06 | 2026-12-10 | Kristel Hernandez | Updated README.md with project information, features, requirements checklist, structure, and AI use disclosure.
+
+v06 | 2026-12-11 | Jess David Doria | Changed the data file paths in main.py from "Data/" to "data/".
+
+v06 | 2026-12-11 | Jess David Doria | Added author tags and docstrings with parameters and return values to main.py, settings.py, path_finder.py, rides.py, route_finder.py, and admin.py.
+
+v06 | 2026-12-11 | Jess David Doria | Changed the currency label on the start screen in settings.py from "P" to "PHP".
+
+v06 | 2026-12-11 | Jess David Doria | Fixed a docstring indentation error in admin.py and changed its data folder from "Data" to "data".
+
+**Milestone:** Find a Route supports all three sort orders, shows the top 3 routes, and allows skipping route selection. All modules use the "data/" folder, and every function has an author tag and a docstring with parameters and return value.
+
+**Testing:**
+- Regular 12.3 km route (Rizal Public Market to Bagumbayan Central Terminal): PHP 35.00
+- Transfer route (Rizal Public Market to St. James College): 14.3 km, 2 rides, 1 transfer, PHP 42.50
+- Sort order options 1 to 3: Passed
+- Route selection skipped with 0: Passed
+- Invalid inputs ("²", "abc", 9) at the Main Menu, passenger type, and sort menus: Passed
+- Admin Mode add and remove stop: Passed
+- Missing routes.csv recreated from default data: Passed
+- Missing trip_history.csv shows "No trips yet.": Passed
+- Clean Exit: Passed
+
+### Known Limitations
+
+- With the routes.csv at this version, each stop pair has at most one path, so the sort order does not change the displayed result.
+- Changes made in Admin Mode take effect on the next program run.
+
+---
+
+## VERSION v07 - EXPANDED ROUTE NETWORK AND README.TXT
+**Status: Completed and Tested**  
+**Git Commit: 53dd2d1**
+
+v07 | 2026-12-11 | Jess David Doria | Added 14 route segments to routes.csv: the Del Pilar Route (two-way), the Luna Route (two-way), and the reverse directions of the Jacinto and Silang Routes, so that stop pairs have alternative paths for ranking.
+
+v07 | 2026-12-11 | Jess David Doria | Added the same 14 route segments to DEFAULT_ROUTES in network.py so a recreated routes.csv matches the data file. An earlier commit (d54da1e) accidentally cut network.py short; it was restored and the rows re-added in d357005.
+
+v07 | 2026-12-11 | Jess David Doria | Reformatted the README with tables and headings, added member roles, a Section 6 requirement checklist with file and function names, per-member AI use entries, and the required project structure, then replaced README.md with README.txt.
+
+**Milestone:** The route network has 41 segments in routes.csv and in the network.py defaults. Find a Route now returns up to 3 alternative routes, and the sort order changes the ranking. The README is submitted as README.txt.
+
+**Testing:**
+- Rizal Public Market to Bagumbayan Central Terminal, Regular, Cheapest Fare: PHP 31.00 (Del Pilar), PHP 35.00 (Rizal), PHP 40.00 (Bonifacio and Del Pilar, 1 transfer)
+- Same trip, Student: PHP 26.35, PHP 29.75, PHP 34.00
+- Same trip, Shortest Distance: third route changes to Del Pilar and Rizal, PHP 42.00
+- Monterey Hills to St. James College: PHP 57.00, PHP 72.00, PHP 72.00 (Luna Route used)
+- Olivarez Plaza to Monterey Hills: PHP 23.00, PHP 32.00
+- University of San Carlos - Aguinaldo Campus to Rizal Public Market: "No available route between these stops."
+- Deleted routes.csv recreated with all 41 segments: Passed
+- All files compile; 44 of 44 functions have author tags and docstrings: Passed
+
+### Known Limitations
+
+- Changes made in Admin Mode take effect on the next program run.
 
 ## VERSION HISTORY NOTES
 
