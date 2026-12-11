@@ -80,19 +80,19 @@ The following items should be checked against the final submitted version:
 
 | #  | Requirement                                           | Status |
 |----|-------------------------------------------------------|:------:|
-| 1  | Main menu and program navigation                      | [] |
-| 2  | Load stops and route data from CSV files              | [] |
-| 3  | Find possible paths between an origin and destination | [] |
-| 4  | Display available stops                               | [] |
-| 5  | Calculate fares and passenger discounts               | [] |
-| 6  | Identify rides and transfers                          | [] |
-| 7  | Display the three recommended route options           | [] |
-| 8  | Save trip search history                              | [] |
-| 9  | Display the five most searched destinations           | [] |
-| 10 | Add and remove stops through Admin Mode               | [] |
-| 11 | Add and remove one-way and two-way route segments     | [] |
-| 12 | Validate user inputs and distances                    | [] |
-| 13 | Handle invalid inputs and missing data files          | [] |
+| 1  | Main menu and program navigation                      | [x] |
+| 2  | Load stops and route data from CSV files              | [x] |
+| 3  | Find possible paths between an origin and destination | [x] |
+| 4  | Display available stops                               | [x] |
+| 5  | Calculate fares and passenger discounts               | [x] |
+| 6  | Identify rides and transfers                          | [x] |
+| 7  | Display the three recommended route options           | [x] |
+| 8  | Save trip search history                              | [x] |
+| 9  | Display the five most searched destinations           | [x] |
+| 10 | Add and remove stops through Admin Mode               | [x] |
+| 11 | Add and remove one-way and two-way route segments     | [x] |
+| 12 | Validate user inputs and distances                    | [x] |
+| 13 | Handle invalid inputs and missing data files          | [x] |
 
 ---
 
