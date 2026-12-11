@@ -127,7 +127,7 @@ def save_routes(routes):
 # ADD STOP
 # Author: Kristel Hernandez
 def add_stop():
-   """Add a new stop after checking for duplicates.
+    """Add a new stop after checking for duplicates.
 
     Parameters:
         None.
