@@ -21,8 +21,22 @@ Jacinto Route,Olivarez Plaza,UPLB Main Gate,1.5
 Jacinto Route,UPLB Main Gate,Raymundo Gate,1.0
 Jacinto Route,Raymundo Gate,Bagumbayan Central Terminal,1.8
 Jacinto Route,Olivarez Plaza,Ayala Malls Feliz,3.0
+Jacinto Route,Bagumbayan Central Terminal,Raymundo Gate,1.8
+Jacinto Route,Raymundo Gate,UPLB Main Gate,1.0
+Jacinto Route,UPLB Main Gate,Olivarez Plaza,1.5
 Silang Route,Ayala Malls Feliz,Olivarez Plaza,3.0
 Silang Route,Monterey Hills,MSH Academy,1.3
 Silang Route,MSH Academy,Ayala Malls Feliz,2.5
+Silang Route,Olivarez Plaza,Ayala Malls Feliz,3.0
+Silang Route,Ayala Malls Feliz,MSH Academy,2.5
+Silang Route,MSH Academy,Monterey Hills,1.3
 Aguinaldo Route,University of San Carlos - Aguinaldo Campus,Gaisano Country Mall,1.6
 Aguinaldo Route,Gaisano Country Mall,Aguinaldo Business Park,4.0
+Del Pilar Route,Rizal Public Market,Bonifacio Bay Mall,3.0
+Del Pilar Route,Bonifacio Bay Mall,S&M Mall,6.0
+Del Pilar Route,S&M Mall,Bagumbayan Central Terminal,1.5
+Del Pilar Route,Bagumbayan Central Terminal,S&M Mall,1.5
+Del Pilar Route,S&M Mall,Bonifacio Bay Mall,6.0
+Del Pilar Route,Bonifacio Bay Mall,Rizal Public Market,3.0
+Luna Route,S&M Mall,St. James College,3.0
+Luna Route,St. James College,S&M Mall,3.0
