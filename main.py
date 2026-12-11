@@ -120,7 +120,7 @@ def main():
     display_start_screen(GROUP_SEED, settings)
 
     # Load stops from stops.csv
-    stops = load_stops("Data/stops.csv")
+    stops = load_stops("data/stops.csv")
 
     if stops is None:
         print(
@@ -131,7 +131,7 @@ def main():
 
     # Load routes and build the network dictionary
     network = load_network(
-        "Data/routes.csv",
+        "data/routes.csv",
         stops
     )
 
