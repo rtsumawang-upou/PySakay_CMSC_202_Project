@@ -85,13 +85,13 @@ def display_start_screen(seed, settings):
 
     print(
         f"Base Fare:          "
-        f"P{settings['base_fare']:.2f} for the first "
+        f"PHP{settings['base_fare']:.2f} for the first "
         f"{settings['base_distance']} km of each ride"
     )
 
     print(
         f"Additional Fare:    "
-        f"P{settings['extra_km_rate']:.2f} per extra km"
+        f"PHP{settings['extra_km_rate']:.2f} per extra km"
     )
 
     print(
