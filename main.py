@@ -1,6 +1,10 @@
 """
 PySakay - Para Po! Jeepney Route Finder
 CMSC 202 - Group 12
+
+This module serves as the main entry point of PySakay.
+It loads the required data, displays the main menu,
+and calls the different features of the program.
 """
 
 from settings import (
@@ -16,9 +20,18 @@ from trip_history import show_top_destinations
 from admin import admin_menu
 from route_finder import run_route_finder
 
-
+# Author: Marizen Simon
 def display_paths(paths):
-    """Display the paths returned by the recursive path finder."""
+    """Display the paths returned by the recursive path finder.
+
+    Parameters:
+        paths: List of possible paths from the origin to
+            the destination.
+
+    Returns:
+        None. Displays each path, its route segments,
+        and total distance.
+    """
 
     if not paths:
         print("No path found.")
@@ -43,9 +56,18 @@ def display_paths(paths):
 
         print(f"Total distance: {total_distance:.1f} km")
 
-
+# Author: Marizen Simon
 def run_path_finder(network):
-    """Ask for an origin and destination and display possible paths."""
+    """Ask for an origin and destination and find possible paths.
+
+    Parameters:
+        network: Dictionary containing jeepney stops
+            and their route connections.
+
+    Returns:
+        None. Displays the available paths or an error
+        message if the input is invalid.
+    """
 
     print()
     print("Find a Route")
@@ -75,8 +97,19 @@ def run_path_finder(network):
 
     display_paths(paths)
 
+# Author: Marizen Simon
 def main_menu(network, stops):
-    """Display the main menu and repeat until the user chooses Exit."""
+    """Display the main menu and process the user's choice.
+
+    Parameters:
+        network: Dictionary containing jeepney stops
+            and their route connections.
+        stops: Collection of available jeepney stops.
+
+    Returns:
+        None. Repeats the main menu until the user
+        chooses to exit the program.
+    """
 
     running = True
 
@@ -112,9 +145,18 @@ def main_menu(network, stops):
             print("Thank you for using PySakay!")
             running = False
 
-
+# Author: Marizen Simon
 def main():
-    """Start the PySakay program."""
+    """Initialize and start the PySakay program.
+
+    Parameters:
+        None.
+
+    Returns:
+        None. Loads the group settings, stops, and routes
+        before opening the main menu. Stops the program
+        if the required data cannot be loaded.
+    """
 
     settings = get_group_settings(GROUP_SEED)
     display_start_screen(GROUP_SEED, settings)
