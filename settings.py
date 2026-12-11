@@ -12,7 +12,7 @@ start screen, and Main Menu input validation.
 GROUP_NAME = "Group 12 - PySakay"
 GROUP_SEED = 7614
 
-
+# Author: Marizen Simon
 def get_group_settings(seed):
     """
     Calculate the fare settings based on the group seed.
@@ -39,7 +39,7 @@ def get_group_settings(seed):
         "discount_rate": discount_rate
     }
 
-
+# Author: Marizen Simon
 def display_start_screen(seed, settings):
     """
     Display the PySakay project information, group members,
@@ -103,7 +103,7 @@ def display_start_screen(seed, settings):
     print()
     print("=" * 60)
 
-
+# Author: Marizen Simon
 def get_valid_menu_choice():
     """
     Prompt repeatedly until the user enters a valid Main Menu choice.
