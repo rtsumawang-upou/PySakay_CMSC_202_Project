@@ -10,7 +10,7 @@ import os
 from decimal import Decimal, InvalidOperation
 
 
-DATA_FOLDER = os.path.join(os.path.dirname(os.path.abspath(__file__)), "Data")
+DATA_FOLDER = os.path.join(os.path.dirname(os.path.abspath(__file__)), "data")
 
 STOPS_FILE = os.path.join(DATA_FOLDER, "stops.csv")
 ROUTES_FILE = os.path.join(DATA_FOLDER, "routes.csv")
