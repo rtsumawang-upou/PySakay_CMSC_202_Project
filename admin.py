@@ -20,8 +20,17 @@ ROUTES_FILE = os.path.join(DATA_FOLDER, "routes.csv")
 # LOAD AND SAVE STOPS
 # ============================================================
 
+# Author: Kristel Hernandez
 def load_stops():
-    """Load stop names from stops.csv."""
+    """Load stop names from stops.csv.
+
+    Parameters:
+        None.
+
+    Returns:
+        A list of nonempty stop names. Raises ValueError if the
+        required column is missing.
+    """
 
     with open(STOPS_FILE, "r", newline="", encoding="utf-8") as file:
         reader = csv.DictReader(file)
@@ -35,9 +44,16 @@ def load_stops():
             if row["stop_name"] and row["stop_name"].strip()
         ]
 
-
+# Author: Kristel Hernandez
 def save_stops(stops):
-    """Save updated stop names to stops.csv."""
+    """Save updated stop names to stops.csv.
+
+    Parameters:
+        stops: List of stop names to save.
+
+    Returns:
+        None. Writes the stop names to stops.csv.
+    """
 
     with open(STOPS_FILE, "w", newline="", encoding="utf-8") as file:
         writer = csv.writer(file)
@@ -49,8 +65,17 @@ def save_stops(stops):
 
 
 # LOAD AND SAVE ROUTES
+# Author: Kristel Hernandez
 def load_routes():
-    """Load route records from routes.csv."""
+    """Load route records from routes.csv.
+
+    Parameters:
+        None.
+
+    Returns:
+        A list of route dictionaries. Raises ValueError if
+        any required column is missing.
+    """
 
     required_columns = [
         "route_name",
@@ -73,9 +98,16 @@ def load_routes():
 
         return list(reader)
 
-
+# Author: Kristel Hernandez
 def save_routes(routes):
-    """Save updated route records to routes.csv."""
+    """Save updated route records to routes.csv.
+
+    Parameters:
+        routes: List of route dictionaries to save.
+
+    Returns:
+        None. Writes the route records to routes.csv.
+    """
 
     fieldnames = [
         "route_name",
@@ -93,8 +125,16 @@ def save_routes(routes):
 
 
 # ADD STOP
+# Author: Kristel Hernandez
 def add_stop():
-    """Add a new stop after checking for duplicates."""
+   """Add a new stop after checking for duplicates.
+
+    Parameters:
+        None.
+
+    Returns:
+        None. Saves a new stop if it is valid and not a duplicate.
+    """
 
     try:
         stops = load_stops()
@@ -121,8 +161,17 @@ def add_stop():
 
 
 # REMOVE STOP AND CONNECTED ROUTE SEGMENTS
+# Author: Kristel Hernandez
 def remove_stop():
-    """Remove a stop and all route segments connected to it."""
+    """Remove a stop and all route segments connected to it.
+
+    Parameters:
+        None.
+
+    Returns:
+        None. Removes the selected stop and its connected
+        route segments from the CSV files.
+    """
 
     try:
         stops = load_stops()
@@ -171,8 +220,17 @@ def remove_stop():
 
 
 # VALIDATE DISTANCE
+# Author: Kristel Hernandez
 def get_valid_distance():
-    """Accept a positive distance with at most one decimal place."""
+    """Accept a positive distance with at most one decimal place.
+
+    Parameters:
+        None.
+
+    Returns:
+        A string representing a positive finite distance
+        formatted to one decimal place.
+    """
 
     while True:
         distance_input = input(
@@ -202,8 +260,17 @@ def get_valid_distance():
 
 
 # ADD ONE-WAY OR TWO-WAY ROUTE SEGMENT
+# Author: Kristel Hernandez
 def add_segment():
-    """Add a one-way or two-way route connection."""
+    """Add a one-way or two-way route connection.
+
+    Parameters:
+        None.
+
+    Returns:
+        None. Saves the new connection if the inputs are valid
+        and the connection does not already exist.
+    """
 
     try:
         stops = load_stops()
@@ -298,8 +365,17 @@ def add_segment():
 
 
 # REMOVE ROUTE SEGMENT
+# Author: Kristel Hernandez
 def remove_segment():
-    """Remove a selected route segment and its reverse, if present."""
+    """Remove a selected route segment and its reverse, if present.
+
+    Parameters:
+        None.
+
+    Returns:
+        None. Removes the selected connection and its reverse
+        under the same route name, if present.
+    """
 
     try:
         routes = load_routes()
@@ -355,8 +431,17 @@ def remove_segment():
 
 
 # ADMIN MENU
+# Author: Kristel Hernandez
 def admin_menu():
-    """Display the Admin Mode menu."""
+    """Display the Admin Mode menu.
+
+    Parameters:
+        None.
+
+    Returns:
+        None. Repeats the menu until the user chooses to return
+        to the main menu.
+    """
 
     while True:
         print("\n========== ADMIN MODE ==========")
