@@ -13,9 +13,17 @@ from fare import calculate_path_fare_and_breakdown
 from settings import GROUP_SEED, get_group_settings
 from trip_history import save_trip_search
 
-
+# Author: Lea C. Valdez
 def get_trip_details(network):
-    """Ask the user for a valid origin and destination."""
+    """Ask the user for a valid origin and destination.
+
+    Parameters:
+        network: Dictionary containing jeepney stops and
+            their route connections.
+
+    Returns:
+        A tuple containing the valid origin and destination.
+    """
 
     print("\n===== FIND A ROUTE =====")
 
@@ -43,9 +51,17 @@ def get_trip_details(network):
 
     return origin, destination
 
-
+# Author: Lea C. Valdez
 def get_passenger_type():
-    """Ask the user to select a passenger type."""
+    """Ask the user to select a passenger type.
+
+    Parameters:
+        None.
+
+    Returns:
+        A tuple containing the passenger type and a Boolean
+        value indicating eligibility for a fare discount.
+    """
 
     print("\n===== PASSENGER TYPE =====")
     print("1. Regular")
@@ -67,9 +83,16 @@ def get_passenger_type():
         else:
             print("Invalid choice. Please select from 1 to 4.")
 
-
+# Author: Lea C. Valdez
 def get_total_distance(path):
-    """Calculate the total distance of a path."""
+    """Calculate the total distance of a path.
+
+    Parameters:
+        path: List of route segment dictionaries.
+
+    Returns:
+        Total distance of the path in kilometers.
+    """
 
     total_distance = 0
 
@@ -78,15 +101,34 @@ def get_total_distance(path):
 
     return total_distance
 
-
+# Author: Lea C. Valdez
 def get_route_distance(route):
-    """Get the total distance of a processed route."""
+    """Get the total distance of a processed route.
+
+    Parameters:
+        route: Dictionary containing the processed route details.
+
+    Returns:
+        Total distance of the route in kilometers.
+    """
 
     return route["total_distance"]
 
-
+# Author: Lea C. Valdez
 def rank_routes(routes, sort_choice):
-    """Rank routes based on the user's selected preference."""
+    """Rank routes based on the user's selected preference.
+
+    Parameters:
+        routes: List of processed route dictionaries.
+        sort_choice: String representing the sorting preference.
+            "1" for cheapest fare, "2" for shortest distance,
+            and "3" for fewest transfers.
+
+    Returns:
+        A list of routes sorted according to the selected
+        preference, with additional criteria used to break ties.
+        Returns the original list if the choice is invalid.
+    """
 
     if sort_choice == "1":
         return sorted(
@@ -120,9 +162,22 @@ def rank_routes(routes, sort_choice):
 
     return routes
 
-
+# Author: Lea C. Valdez
 def process_routes(paths, is_discounted, settings):
-    """Process each path and calculate its rides, transfers, and fare."""
+    """Process each path and calculate its rides, transfers, and fare.
+
+    Parameters:
+        paths: List of possible paths returned by the path finder.
+        is_discounted: Boolean value indicating whether the
+            passenger is eligible for a fare discount.
+        settings: Group settings used for fare calculation.
+
+    Returns:
+        A list of processed route dictionaries containing the
+        path, rides, transfers, total distance, total fare,
+        and fare breakdown. Paths with processing or fare
+        calculation errors are skipped.
+    """
 
     processed_routes = []
 
@@ -160,9 +215,18 @@ def process_routes(paths, is_discounted, settings):
 
     return processed_routes
 
-
+# Author: Lea C. Valdez
 def get_sort_choice():
-    """Ask the user how they want the routes ranked."""
+    """Ask the user how they want the routes ranked.
+
+    Parameters:
+        None.
+
+    Returns:
+        A string representing the user's sorting preference.
+        "1" for cheapest fare, "2" for shortest distance,
+        and "3" for fewest transfers.
+    """
 
     print("\n===== SORT ROUTES =====")
     print("1. Cheapest Fare")
@@ -178,9 +242,19 @@ def get_sort_choice():
         print("Invalid choice. Please select from 1 to 3.")
 
 
-
+# Author: Lea C. Valdez
 def display_top_routes(routes):
-    """Display the three highest-ranked routes with their details."""
+    """Display the three highest-ranked routes with their details.
+
+    Parameters:
+        routes: List of processed routes ranked according
+            to the user's sorting preference.
+
+    Returns:
+        None. Displays up to three routes with their total
+        distance, number of rides, transfers, total fare,
+        and ride details.
+    """
 
     if not routes:
         print("\nNo route found.")
@@ -208,10 +282,18 @@ def display_top_routes(routes):
             )
 
 
-
+# Author: Lea C. Valdez
 def select_route(routes):
-    """Ask the user to select a route or skip the selection."""
+    """Ask the user to select a route or skip the selection.
 
+    Parameters:
+        routes: List of processed and ranked route dictionaries.
+
+    Returns:
+        A dictionary containing the selected route details.
+        Returns None if no route is available or if the
+        user chooses to skip the selection.
+    """
     top_routes = routes[:3]
 
     if not top_routes:
@@ -236,9 +318,18 @@ def select_route(routes):
         print("Invalid choice. Please select an available route or enter 0 to skip.")
 
 
-
+# Author: Lea C. Valdez
 def display_fare_breakdown(route):
-    """Display the fare breakdown of the selected route."""
+    """Display the fare breakdown of the selected route.
+
+    Parameters:
+        route: Dictionary containing the selected route details,
+            including its fare breakdown and total fare.
+
+    Returns:
+        None. Displays the fare breakdown and total fare
+        of the selected route.
+    """
 
     print("\n===== FARE BREAKDOWN =====")
 
@@ -247,9 +338,23 @@ def display_fare_breakdown(route):
 
     print(f"\nTotal Fare: PHP {route['total_fare']:.2f}")
 
-
+# Author: Lea C. Valdez
 def run_route_finder(network):
-    """Run the complete Find a Route workflow."""
+    """Run the complete Find a Route workflow.
+
+    Parameters:
+        network: Dictionary containing jeepney stops and
+            their route connections.
+
+    Returns:
+        A dictionary containing the origin, destination,
+        passenger type, selected path, rides, transfers,
+        total distance, total fare, fare breakdown, and
+        trip history saving status.
+
+        Returns None if no route is found, no route can be
+        processed, or the user skips route selection.
+    """
 
     origin, destination = get_trip_details(network)
 
