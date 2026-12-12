@@ -76,4 +76,5 @@ date,member_name,hours,what_i_did,functions_touched,problems_met
 2026-12-12,Jessamaine Tangoan,1.5,"Wrote script for function recording, and recorded the demo.","None","None"
 2026-12-05,Blessed Valencia,0.5,"Created the network.py and attended the weekly group meeting.","Weekly group meeting, network.py","None"
 2026-12-06,Blessed Valencia,2,"Updated network.py in the github repository","network.py","None"
+2026-12-12,Marizen Simon,2.0,"Removed unused route helper functions and imports from main.py, standardized PHP currency formatting in settings.py, and completed regression testing for all five Main Menu options, including route ranking, Skip selection, and clean Exit. Committed and pushed the changes to GitHub.","main.py; settings.py; regression testing; Git integration","None"
 2026-12-12,Blessed Valencia,2,"Created the sample_ouput in the github repository, and reviewed the pending tasks","network.py","None"
