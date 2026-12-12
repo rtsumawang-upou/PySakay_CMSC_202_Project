@@ -180,12 +180,17 @@ GitHub
 
 9. How to Run
 
-1. Clone or download the project repository.
-2. Open the project folder in your terminal.
-3. Make sure the data folder contains the required CSV files.
-4. Run the application:
+a. Extract the contents of the submitted ZIP file.
+b. Open the extracted CMSC202_PySakay_OptionA folder.
+c. Ensure that Python 3 is installed on your computer.
+d. Make sure the data/ folder contains the required CSV files.
+e. Open the terminal inside the project folder (the folder containing main.py).
+f. Run the application using the appropriate command:
+        Windows: python main.py
+        macOS / Linux: python3 main.py
+g. Follow the instructions displayed on the Main Menu.
 
-python3 main.py
+Note: The program uses only the Python Standard Library. No additional packages or dependencies need to be installed.
 
 ---
 
