@@ -79,3 +79,5 @@ date,member_name,hours,what_i_did,functions_touched,problems_met
 2026-12-12,Marizen Simon,2.0,"Removed unused route helper functions and imports from main.py, standardized PHP currency formatting in settings.py, and completed regression testing for all five Main Menu options, including route ranking, Skip selection, and clean Exit. Committed and pushed the changes to GitHub.","main.py; settings.py; regression testing; Git integration","None"
 2026-12-12,Blessed Valencia,2,"Created the sample_ouput in the github repository, and reviewed the pending tasks","network.py","None"
 2026-12-13,Blessed Valencia,3,"Added the sample ouputs in the sample_outputs folder in github repository, and recorded the 1 minute part","sample_output","None"
+2026-12-12,Jethneil Joem Calayan,2.0,"Prepare the script and created a video presentation explaining the recursive function.","find_paths(), path_finder.py","Waiting for feedback if there are adjustments needed."
+2026-12-13,Jethneil Joem Calayan,4.0,"Finalized handtrace table, sample network and output for the final documentation.","find_paths(), path_finder.py","Waiting for feedback if there are adjustments needed."
