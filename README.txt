@@ -96,7 +96,7 @@ Save Changes  |  Save updated stop and route records to the corresponding CSV fi
     admin.py - get_valid_distance(): while loop repeats distance validation.
 
 [x] 4. Functions
-    The program has 44 functions across nine Python files,
+    The program has 42 functions across nine Python files,
     with at least one significant function assigned to each member.
     Examples of member contributions:
     trip_history.py - save_trip_search() (Jess David Doria)
@@ -161,7 +161,7 @@ Save Changes  |  Save updated stop and route records to the corresponding CSV fi
     project modules. No pip packages are required.
 
 [x] 12. Comments and naming
-    All 44 functions have author tags and docstrings, with descriptive
+    All 42 functions have author tags and docstrings, with descriptive
     variable and function names.
     Examples: path_finder.py - find_paths(); network.py - load_network();
     admin.py - add_segment(); route_finder.py - run_route_finder().
