@@ -15,87 +15,9 @@ from settings import (
 )
 
 from network import load_stops, load_network
-from path_finder import find_paths
 from trip_history import show_top_destinations
 from admin import admin_menu
 from route_finder import run_route_finder
-
-# Author: Marizen Simon
-def display_paths(paths):
-    """Display the paths returned by the recursive path finder.
-
-    Parameters:
-        paths: List of possible paths from the origin to
-            the destination.
-
-    Returns:
-        None. Displays each path, its route segments,
-        and total distance.
-    """
-
-    if not paths:
-        print("No path found.")
-        return
-
-    print(f"{len(paths)} path(s) found.")
-
-    for path_number, path in enumerate(paths, start=1):
-        print()
-        print(f"Path {path_number}:")
-
-        total_distance = 0
-
-        for connection in path:
-            print(
-                f"{connection['from_stop']} -> "
-                f"{connection['to_stop']} "
-                f"({connection['route_name']}, "
-                f"{connection['distance_km']} km)"
-            )
-            total_distance += connection["distance_km"]
-
-        print(f"Total distance: {total_distance:.1f} km")
-
-# Author: Marizen Simon
-def run_path_finder(network):
-    """Ask for an origin and destination and find possible paths.
-
-    Parameters:
-        network: Dictionary containing jeepney stops
-            and their route connections.
-
-    Returns:
-        None. Displays the available paths or an error
-        message if the input is invalid.
-    """
-
-    print()
-    print("Find a Route")
-
-    origin = input("Enter origin: ").strip()
-    destination = input("Enter destination: ").strip()
-
-    if origin not in network:
-        print("Origin was not found in the network.")
-        return
-
-    if destination not in network:
-        print("Destination was not found in the network.")
-        return
-
-    if origin == destination:
-        print("Origin and destination must be different.")
-        return
-
-    paths = find_paths(
-        origin,
-        destination,
-        network,
-        [],
-        []
-    )
-
-    display_paths(paths)
 
 # Author: Marizen Simon
 def main_menu(network, stops):
