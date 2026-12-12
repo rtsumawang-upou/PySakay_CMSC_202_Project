@@ -1,1 +1,155 @@
+============================================================
+                PARA PO! JEEPNEY ROUTE FINDER
+                         PySakay
+============================================================
 
+Group: Group 12 - PySakay
+Group Seed: 7614
+
+GROUP MEMBERS
+------------------------------------------------------------
+Jess David Doria            Team Lead
+Marizen Simon               Integration Lead
+Blessed Valencia            Data and Files Lead
+Lea Valdez                  Quality and Testing Lead
+Kristel Hernandez           Documentation Lead
+Jethneil Joem Calayan       Feature Programmer 1
+Romilton Sumawang           Feature Programmer 2
+Jessamaine Tangoan          Feature Programmer 3
+
+FARE RULES
+------------------------------------------------------------
+Base Fare:          PHP15.00 for the first 3 km of each ride
+Additional Fare:    PHP2.00 per extra km
+Passenger Discount: 15% for students, senior citizens, and PWDs
+
+============================================================
+
+Stops and routes loaded successfully.
+
+Main Menu
+1. Find a Route
+2. View All Stops
+3. Admin Mode
+4. Most Searched Destinations
+5. Exit
+Enter your choice (1-5): 2
+
+===== AVAILABLE JEEPNEY STOPS =====
+1. Rizal Public Market
+2. FPIP Gate Entrance
+3. S&M Mall
+4. Bagumbayan Central Terminal
+5. Tandang Sora / Demetria Reynado Intersection
+6. Philand Drive
+7. St. James College
+8. Bonifacio East Central School
+9. Waltermore Mart
+10. Bonifacio Bay Mall
+11. Olivarez Plaza
+12. UPLB Main Gate
+13. Raymundo Gate
+14. Monterey Hills
+15. MSH Academy
+16. Ayala Malls Feliz
+17. University of San Carlos - Aguinaldo Campus
+18. Gaisano Country Mall
+19. Aguinaldo Business Park
+
+Total Stops: 19
+
+Main Menu
+1. Find a Route
+2. View All Stops
+3. Admin Mode
+4. Most Searched Destinations
+5. Exit
+Enter your choice (1-5): 4
+
+Top 5 Most Searched Destinations
+1. FPIP Gate Entrance - 1 search(es)
+
+Main Menu
+1. Find a Route
+2. View All Stops
+3. Admin Mode
+4. Most Searched Destinations
+5. Exit
+Enter your choice (1-5): 1
+
+===== FIND A ROUTE =====
+Enter origin: Waltermore Mart
+Enter destination: MSH Academy
+
+===== PASSENGER TYPE =====
+1. Regular
+2. Student
+3. Senior Citizen
+4. PWD
+Select passenger type (1-4): 1
+
+===== SORT ROUTES =====
+1. Cheapest Fare
+2. Shortest Distance
+3. Fewest Transfers
+Choose sorting preference (1-3): 1
+
+===== TOP 3 ROUTES =====
+
+Route 1
+Total Distance: 24.3 km
+Number of Rides: 4
+Number of Transfers: 3
+Total Fare: PHP 88.00
+Route Details:
+Waltermore Mart -> Bonifacio Bay Mall (Bonifacio Route) - 7.0 km
+Bonifacio Bay Mall -> Bagumbayan Central Terminal (Del Pilar Route) - 7.5 km
+Bagumbayan Central Terminal -> Ayala Malls Feliz (Jacinto Route) - 7.3 km
+Ayala Malls Feliz -> MSH Academy (Silang Route) - 2.5 km
+
+Route 2
+Total Distance: 24.3 km
+Number of Rides: 4
+Number of Transfers: 3
+Total Fare: PHP 88.00
+Route Details:
+Waltermore Mart -> Bonifacio Bay Mall (Bonifacio Route) - 7.0 km
+Bonifacio Bay Mall -> Bagumbayan Central Terminal (Del Pilar Route) - 7.5 km
+Bagumbayan Central Terminal -> Olivarez Plaza (Jacinto Route) - 4.3 km
+Olivarez Plaza -> MSH Academy (Silang Route) - 5.5 km
+
+Route 3
+Total Distance: 24.3 km
+Number of Rides: 5
+Number of Transfers: 4
+Total Fare: PHP 99.00
+Route Details:
+Waltermore Mart -> Bonifacio Bay Mall (Bonifacio Route) - 7.0 km
+Bonifacio Bay Mall -> S&M Mall (Del Pilar Route) - 6.0 km
+S&M Mall -> Bagumbayan Central Terminal (Rizal Route) - 1.5 km
+Bagumbayan Central Terminal -> Ayala Malls Feliz (Jacinto Route) - 7.3 km
+Ayala Malls Feliz -> MSH Academy (Silang Route) - 2.5 km
+
+===== SELECT A ROUTE =====
+0. Skip route selection
+Select a route (0-3): 1
+
+===== FARE BREAKDOWN =====
+Ride 1 (7.0 km): 4.0 extra km counted as 4 km. PHP 15.00 + (4 * PHP 2.00) = PHP 23.00
+Ride 2 (7.5 km): 4.5 extra km counted as 5 km. PHP 15.00 + (5 * PHP 2.00) = PHP 25.00
+Ride 3 (7.3 km): 4.3 extra km counted as 5 km. PHP 15.00 + (5 * PHP 2.00) = PHP 25.00
+Ride 4 (2.5 km): Base fare PHP 15.00
+--------------------------------
+Total Path Fare: PHP 88.00
+
+Total Fare: PHP 88.00
+Trip saved.
+
+Main Menu
+1. Find a Route
+2. View All Stops
+3. Admin Mode
+4. Most Searched Destinations
+5. Exit
+Enter your choice (1-5): 5
+Thank you for using PySakay!
