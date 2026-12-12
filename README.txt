@@ -234,7 +234,13 @@ CMSC202_PySakay_OptionA/
    AI use disclosure: Not yet provided by the member.
 
 3. Blessed Valencia
-   AI use disclosure: Not yet provided by the member.
+   Tools: ChatGPT (OpenAI) and Microsoft Copilot
+   What was asked:  Asked AI to clarify project requirements,
+   review my initial network.py code, and suggest improvements
+   to data validation and error handling.
+   How it helped:  Clarified the requirements, helped identify
+   potential coding issues, and guided improvements to CSV
+   loading and missing-file handling.
 
 4. Lea Valdez
    AI use disclosure: Not yet provided by the member.
