@@ -200,7 +200,6 @@ CMSC202_PySakay_OptionA/
 │
 ├── README.txt
 ├── design_document.pdf
-├── test_plan.pdf
 ├── main.py
 ├── admin.py
 ├── network.py
