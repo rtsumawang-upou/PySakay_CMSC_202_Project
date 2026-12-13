@@ -226,9 +226,9 @@ CMSC202_PySakay_OptionA/
 
 1. Jess David Doria
    Tools: ChatGPT (OpenAI) and Claude (Anthropic)
-   What was asked: Asked AI to explain each sections of the design guide
+   What was asked: Asked AI to explain each section of the design guide
    in detail such as expectations and how the group should approach the
-   completion of the project, helped checked the code I initially developed,
+   completion of the project, helped check the code I initially developed,
    and validated if the working files are within the requirements.
    How it helped: Generated a team plan that we used as our guide in what
    should be prepared and submitted per week, explained code behavior and errors, 
@@ -247,7 +247,13 @@ CMSC202_PySakay_OptionA/
    loading and missing-file handling.
 
 4. Lea Valdez
-   AI use disclosure: Not yet provided by the member.
+   Tools: ChatGPT (OpenAI)
+   What was asked:  Help with understanding and checking my code, 
+   fixing errors, improving route sorting and input validation,
+   and testing the program.
+   How it helped:  It gave me suggestions and explanations that
+   helped me understand the code and fix some issues. I also used
+   it as a guide when testing the program.
 
 5. Kristel Hernandez
    AI use disclosure: Not yet provided by the member.
@@ -259,7 +265,11 @@ CMSC202_PySakay_OptionA/
    AI use disclosure: Not yet provided by the member.
 
 8. Jessamaine Tangoan
-   AI use disclosure: Not yet provided by the member.
+   Tools: Claude (Anthropic)
+   What was asked:  Assistance with debugging my code and reviewing
+   my pseudocode based on my planned program flow.
+   How it helped:  Helped identify errors and improve clarity while
+   following the logic and approach I developed.
 
 All group members are responsible for understanding, reviewing, testing, 
 and verifying their respective contributions and the final program.
@@ -268,7 +278,6 @@ and verifying their respective contributions and the final program.
 
 12. Demonstration Video
 
-Item  |  Details
-YouTube Link  |  
-
-The demonstration video presents the PySakay system, its main features, and the contributions of the group members.
+YouTube Link:
+The demonstration video presents the PySakay system, its main features, 
+and the contributions of the group members.
