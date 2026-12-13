@@ -164,6 +164,41 @@ v07 | 2026-12-11 | Jess David Doria | Reformatted the README with tables and hea
 
 - Changes made in Admin Mode take effect on the next program run.
 
+## VERSION v08 - FINAL CLEANUP, SAMPLE DATA, AND README UPDATES
+**Status: Completed and Tested**  
+**Git Commit: be8b521**
+
+v08 | 2026-12-12 | Marizen Simon | Removed the unused display_paths() and run_path_finder() functions and the unused find_paths import from main.py.
+
+v08 | 2026-12-12 | Marizen Simon | Changed the start-screen fare labels in settings.py from "PHP15.00" to "PHP 15.00" to match the rest of the program.
+
+v08 | 2026-12-12 | Marizen Simon | Removed the copies of pysakay_portal.html from versions/v05, v06, and v07.
+
+v08 | 2026-12-12 | Blessed Valencia | Added sample_outputs/ with three recorded program runs (test1.txt, test2.txt, test3.txt).
+
+v08 | 2026-12-13 | Blessed Valencia | Added her AI use disclosure to README.txt.
+
+v08 | 2026-12-13 | Jess David Doria | Updated README.txt: run instructions for the submitted ZIP (Windows and macOS/Linux commands, open the terminal inside the project folder), function count changed from 44 to 42, and test_plan.pdf removed from the project structure because the test plan is in the design document.
+
+v08 | 2026-12-13 | Jess David Doria | Added the remaining members' AI use disclosures to README.txt and corrected wording in the AI Use section.
+
+v08 | 2026-12-13 | Jess David Doria | Saved three trips from program runs to data/trip_history.csv as sample data for Most Searched Destinations.
+
+**Milestone:** The final program has 42 functions across nine files, each with an author tag and a docstring. Unused code is removed, currency labels are consistent, every member's AI use is declared, and sample outputs and sample trip data are included.
+
+**Testing:**
+- All nine program files compile: Passed
+- Find a Route for every stop pair, passenger type, and sort order (8,208 runs): 0 crashes
+- Start screen shows "PHP 15.00" and "PHP 2.00": Passed
+- Invalid inputs at every menu: rejected with a message and asked again: Passed
+- Missing stops.csv, routes.csv, trip_history.csv, and data/ folder: recreated or handled: Passed
+- Most Searched Destinations with the sample trips: Bagumbayan Central Terminal (2), St. James College (1): Passed
+- 42 of 42 functions have author tags and docstrings: Passed
+
+### Known Limitations
+
+- Changes made in Admin Mode take effect on the next program run.
+
 ## VERSION HISTORY NOTES
 
 - v01 is the original first running integrated version.
