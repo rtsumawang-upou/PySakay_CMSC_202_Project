@@ -227,7 +227,7 @@ CMSC202_PySakay_OptionA/
 1. Jess David Doria
    Tools: ChatGPT (OpenAI) and Claude (Anthropic)
    What was asked: Asked AI to explain each section of the design guide
-   in detail such as expectations and how the group should approach the
+   in detail, such as expectations and how the group should approach the
    completion of the project, helped check the code I initially developed,
    and validated if the working files are within the requirements.
    How it helped: Generated a team plan that we used as our guide in what
@@ -235,7 +235,10 @@ CMSC202_PySakay_OptionA/
    and identified items in the working files requiring revision.
 
 2. Marizen Simon
-   AI use disclosure: Not yet provided by the member.
+   Tools Used: Microsoft Copilot
+   What Was Asked: Asked for guidance on Python syntax and Git commands.
+   How It Helped: Provided explanations and troubleshooting suggestions to
+   help understand errors and resolve issues.
 
 3. Blessed Valencia
    Tools: ChatGPT (OpenAI) and Microsoft Copilot
@@ -256,13 +259,31 @@ CMSC202_PySakay_OptionA/
    it as a guide when testing the program.
 
 5. Kristel Hernandez
-   AI use disclosure: Not yet provided by the member.
+   Tools Used: ChatGPT (OpenAI) and Claude (Anthropic)
+   What was asked: We asked for checking our code, fixing possible
+   errors, and organizing our project documentation, including the 
+   design document and README.
+   How it helped: These tools helped us understand some parts of the
+   project better, gave us suggestions on how to improve our code and
+   documentation, and helped us identify possible errors. We used their
+   responses as a guide and reviewed the suggestions.
 
 6. Jethneil Joem Calayan
-   AI use disclosure: Not yet provided by the member.
+   Tools Used: ChatGPT
+   What Was Asked: Asked whether a built-in function exists for a
+   specific task (e.g., copying a value and assigning it to a new variable).
+   How It Helped: Recommended appropriate and allowed built-in functions and
+   explained their syntax and usage, helping with code debugging and identifying 
+   suitable functions for specific programming tasks.
 
 7. Romilton Sumawang
-   AI use disclosure: Not yet provided by the member.
+   Tools: Claude (Anthropic)
+   What was asked for: A team-only study and QA portal for PySakay 
+   that explains the code, copies its logic into a browser simulator, 
+   runs TC-01 to TC-15, and tracks the rubric and Live Q&A prep.
+   How it helped: Every member learned the full codebase, outputs were 
+   quicker to check, and we found spec gaps before submitting. The portal
+   is not part of the submission. The PySakay code is our own work.
 
 8. Jessamaine Tangoan
    Tools: Claude (Anthropic)
@@ -278,6 +299,6 @@ and verifying their respective contributions and the final program.
 
 12. Demonstration Video
 
-YouTube Link:
+YouTube Link: https://youtu.be/5zbJyT9nfA0?si=T1WWNNRXx7Xj7VBv
 The demonstration video presents the PySakay system, its main features, 
 and the contributions of the group members.
