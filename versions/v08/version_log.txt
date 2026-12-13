@@ -1,0 +1,208 @@
+# PySakay - Para Po! Jeepney Route Finder
+CMSC 202 - Group 12
+
+# VERSION LOG
+
+## VERSION v01 - FIRST RUNNING INTEGRATED VERSION
+**Status: Completed**
+
+v01 | 2026-11-28 | Marizen Simon | Integrated the group settings, start screen, input validation, Main Menu, CSV loader, and recursive path finder.
+
+v01 | 2026-11-28 | Blessed Valencia | Developed the stops/routes CSV loader and network dictionary.
+
+v01 | 2026-11-28 | Jethneil Joem Calayan | Developed the recursive path-finding function.
+
+---
+
+## VERSION v02 - INITIAL MODULARIZATION
+**Status: Completed and Tested**  
+**Git Commit: 1bf0343**
+
+v02 | 2026-12-01 | Kristel Hernandez | Developed admin.py for managing stops and route segments, including input validation.
+
+v02 | 2026-12-03 | Jess David Doria | Completed trip_history.py and provided integration instructions.
+
+v02 | 2026-12-03 | Kristel Hernandez | Updated README.md with project information, features, structure, and execution instructions.
+
+v02 | 2026-12-04 | Lea Valdez | Developed the initial route_finder.py functions for trip validation, distance calculation, route ranking, and Top 3 display.
+
+v02 | 2026-12-04 | Blessed Valencia | Reviewed network.py requirements and updated the data-folder naming convention.
+
+v02 | 2026-12-04 | Jessamaine H. Tangoan | Created rides.py for ride grouping, transfer counting, and ride-distance calculation.
+
+v02 | 2026-12-06 | Marizen Simon | Modularized settings.py, improved the start screen with member roles and fare rules, and integrated Admin Mode and Most Searched Destinations into main.py.
+
+**Milestone:** The program runs with modular settings, Admin Mode, and Most Searched Destinations. CSV loading and recursive path finding remain in main.py.
+
+**Testing:** Startup, CSV loading, recursive route finding, Admin Mode navigation, Most Searched Destinations, and Exit passed.
+
+---
+
+## VERSION v03 - CORE MODULE INTEGRATION
+**Status: Completed and Tested**  
+**Git Commit: 0787d85**
+
+v03 | 2026-12-06 | Jethneil Joem Calayan | Finalized path_finder.py and provided integration notes and sample tests.
+
+v03 | 2026-12-06 | Marizen Simon | Integrated network.py and path_finder.py into main.py, removed duplicate functions, and verified the 15.0 km route test.
+
+**Milestone:** Network loading and recursive path finding are handled by their dedicated modules.
+
+**Testing:** Startup, CSV loading, 15.0 km recursive route, Admin Mode navigation, Most Searched Destinations, and Exit passed.
+
+---
+
+## VERSION v04 - FARE CALCULATION MODULE
+**Status: Completed and Tested**  
+**Git Commit: 5bd4d8c**
+
+v04 | 2026-12-07 | Romilton Sumawang | Developed fare.py for regular and discounted fares, transfer fares, fare breakdowns, and input validation.
+
+v04 | 2026-12-07 | Romilton Sumawang | Prepared the Fare Integration Guide documenting the required module interfaces.
+
+**Milestone:** The fare-calculation module is available and independently tested. The complete Find a Route fare workflow is not yet connected to Main Menu Option 1.
+
+**Testing:** All seven fare self-tests passed. Startup, CSV loading, recursive route finding, Admin Mode navigation, Most Searched Destinations, and Exit also passed.
+
+---
+
+## VERSION v05 - INTEGRATED ROUTE WORKFLOW
+**Status: Completed and Tested with Known Limitations**  
+**Git Commit: 947ca95**
+
+v05 | 2026-12-07 | Lea Valdez | Updated route_finder.py to connect route finding, passenger selection, ride segmentation, fare calculation, route selection, and trip-history saving.
+
+v05 | 2026-12-07 | Marizen Simon | Integrated the updated Find a Route workflow into main.py and tested regular and discounted fares, transfer counting, route selection, input validation, and trip-history saving.
+
+v05 | 2026-12-07 | Marizen Simon | Implemented View All Stops in main.py and verified that all 19 available stops display correctly.
+
+**Milestone:** All five Main Menu options are functional at their tested level. Find a Route supports regular and discounted fares, transfers, route selection, and trip-history saving.
+
+**Testing:**
+- Regular 15.0 km route: PHP 39.00
+- Student discounted route: PHP 33.15
+- Transfer route: 11.5 km, 2 rides, 1 transfer, PHP 44.00
+- View All Stops: 19 stops displayed
+- Admin Mode navigation: Passed
+- Most Searched Destinations: Passed
+- Trip-history saving: Passed
+- Clean Exit: Passed
+
+### Known Limitations
+
+- Ranking-preference selection for cheapest fare, shortest distance, and fewest transfers still requires completion and testing.
+- The option to skip route selection and trip-history saving still requires completion and testing.
+
+These items will be addressed in a subsequent tested update.
+
+---
+## VERSION v06 - ROUTE RANKING, DOCUMENTATION, AND FINAL FIXES
+**Status: Completed and Tested**  
+**Git Commit: 2efe008**
+
+v06 | 2026-12-08 | Jess David Doria | Changed the trip-history file path in trip_history.py from "Data/" to "data/" to match the project folder.
+
+v06 | 2026-12-08 | Romilton Sumawang | Changed the currency label in the fare.py breakdown from "P" to "PHP".
+
+v06 | 2026-12-10 | Lea Valdez | Updated route_finder.py to rank routes by cheapest fare, shortest distance, or fewest transfers, show the top 3, and allow 0 to skip route selection.
+
+v06 | 2026-12-10 | Lea Valdez | Updated menu input validation in settings.py so non-standard digits such as "²" are rejected.
+
+v06 | 2026-12-10 | Kristel Hernandez | Updated README.md with project information, features, requirements checklist, structure, and AI use disclosure.
+
+v06 | 2026-12-11 | Jess David Doria | Changed the data file paths in main.py from "Data/" to "data/".
+
+v06 | 2026-12-11 | Jess David Doria | Added author tags and docstrings with parameters and return values to main.py, settings.py, path_finder.py, rides.py, route_finder.py, and admin.py.
+
+v06 | 2026-12-11 | Jess David Doria | Changed the currency label on the start screen in settings.py from "P" to "PHP".
+
+v06 | 2026-12-11 | Jess David Doria | Fixed a docstring indentation error in admin.py and changed its data folder from "Data" to "data".
+
+**Milestone:** Find a Route supports all three sort orders, shows the top 3 routes, and allows skipping route selection. All modules use the "data/" folder, and every function has an author tag and a docstring with parameters and return value.
+
+**Testing:**
+- Regular 12.3 km route (Rizal Public Market to Bagumbayan Central Terminal): PHP 35.00
+- Transfer route (Rizal Public Market to St. James College): 14.3 km, 2 rides, 1 transfer, PHP 42.50
+- Sort order options 1 to 3: Passed
+- Route selection skipped with 0: Passed
+- Invalid inputs ("²", "abc", 9) at the Main Menu, passenger type, and sort menus: Passed
+- Admin Mode add and remove stop: Passed
+- Missing routes.csv recreated from default data: Passed
+- Missing trip_history.csv shows "No trips yet.": Passed
+- Clean Exit: Passed
+
+### Known Limitations
+
+- With the routes.csv at this version, each stop pair has at most one path, so the sort order does not change the displayed result.
+- Changes made in Admin Mode take effect on the next program run.
+
+---
+
+## VERSION v07 - EXPANDED ROUTE NETWORK AND README.TXT
+**Status: Completed and Tested**  
+**Git Commit: 53dd2d1**
+
+v07 | 2026-12-11 | Jess David Doria | Added 14 route segments to routes.csv: the Del Pilar Route (two-way), the Luna Route (two-way), and the reverse directions of the Jacinto and Silang Routes, so that stop pairs have alternative paths for ranking.
+
+v07 | 2026-12-11 | Jess David Doria | Added the same 14 route segments to DEFAULT_ROUTES in network.py so a recreated routes.csv matches the data file. An earlier commit (d54da1e) accidentally cut network.py short; it was restored and the rows re-added in d357005.
+
+v07 | 2026-12-11 | Jess David Doria | Reformatted the README with tables and headings, added member roles, a Section 6 requirement checklist with file and function names, per-member AI use entries, and the required project structure, then replaced README.md with README.txt.
+
+**Milestone:** The route network has 41 segments in routes.csv and in the network.py defaults. Find a Route now returns up to 3 alternative routes, and the sort order changes the ranking. The README is submitted as README.txt.
+
+**Testing:**
+- Rizal Public Market to Bagumbayan Central Terminal, Regular, Cheapest Fare: PHP 31.00 (Del Pilar), PHP 35.00 (Rizal), PHP 40.00 (Bonifacio and Del Pilar, 1 transfer)
+- Same trip, Student: PHP 26.35, PHP 29.75, PHP 34.00
+- Same trip, Shortest Distance: third route changes to Del Pilar and Rizal, PHP 42.00
+- Monterey Hills to St. James College: PHP 57.00, PHP 72.00, PHP 72.00 (Luna Route used)
+- Olivarez Plaza to Monterey Hills: PHP 23.00, PHP 32.00
+- University of San Carlos - Aguinaldo Campus to Rizal Public Market: "No available route between these stops."
+- Deleted routes.csv recreated with all 41 segments: Passed
+- All files compile; 44 of 44 functions have author tags and docstrings: Passed
+
+### Known Limitations
+
+- Changes made in Admin Mode take effect on the next program run.
+
+## VERSION v08 - FINAL CLEANUP, SAMPLE DATA, AND README UPDATES
+**Status: Completed and Tested**  
+**Git Commit: be8b521**
+
+v08 | 2026-12-12 | Marizen Simon | Removed the unused display_paths() and run_path_finder() functions and the unused find_paths import from main.py.
+
+v08 | 2026-12-12 | Marizen Simon | Changed the start-screen fare labels in settings.py from "PHP15.00" to "PHP 15.00" to match the rest of the program.
+
+v08 | 2026-12-12 | Marizen Simon | Removed the copies of pysakay_portal.html from versions/v05, v06, and v07.
+
+v08 | 2026-12-12 | Blessed Valencia | Added sample_outputs/ with three recorded program runs (test1.txt, test2.txt, test3.txt).
+
+v08 | 2026-12-13 | Blessed Valencia | Added her AI use disclosure to README.txt.
+
+v08 | 2026-12-13 | Jess David Doria | Updated README.txt: run instructions for the submitted ZIP (Windows and macOS/Linux commands, open the terminal inside the project folder), function count changed from 44 to 42, and test_plan.pdf removed from the project structure because the test plan is in the design document.
+
+v08 | 2026-12-13 | Jess David Doria | Added the remaining members' AI use disclosures to README.txt and corrected wording in the AI Use section.
+
+v08 | 2026-12-13 | Jess David Doria | Saved three trips from program runs to data/trip_history.csv as sample data for Most Searched Destinations.
+
+**Milestone:** The final program has 42 functions across nine files, each with an author tag and a docstring. Unused code is removed, currency labels are consistent, every member's AI use is declared, and sample outputs and sample trip data are included.
+
+**Testing:**
+- All nine program files compile: Passed
+- Find a Route for every stop pair, passenger type, and sort order (8,208 runs): 0 crashes
+- Start screen shows "PHP 15.00" and "PHP 2.00": Passed
+- Invalid inputs at every menu: rejected with a message and asked again: Passed
+- Missing stops.csv, routes.csv, trip_history.csv, and data/ folder: recreated or handled: Passed
+- Most Searched Destinations with the sample trips: Bagumbayan Central Terminal (2), St. James College (1): Passed
+- 42 of 42 functions have author tags and docstrings: Passed
+
+### Known Limitations
+
+- Changes made in Admin Mode take effect on the next program run.
+
+## VERSION HISTORY NOTES
+
+- v01 is the original first running integrated version.
+- v02 through v05 were reconstructed from historical Git commits and tested independently.
+- Each version preserves the functionality available at its corresponding development milestone.
+- Individual contribution dates are retained for attribution.
+- Later improvements will be recorded separately after implementation and regression testing.

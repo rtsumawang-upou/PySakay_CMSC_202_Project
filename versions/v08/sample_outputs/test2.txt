@@ -1,0 +1,103 @@
+============================================================
+                PARA PO! JEEPNEY ROUTE FINDER
+                         PySakay
+============================================================
+
+Group: Group 12 - PySakay
+Group Seed: 7614
+
+GROUP MEMBERS
+------------------------------------------------------------
+Jess David Doria            Team Lead
+Marizen Simon               Integration Lead
+Blessed Valencia            Data and Files Lead
+Lea Valdez                  Quality and Testing Lead
+Kristel Hernandez           Documentation Lead
+Jethneil Joem Calayan       Feature Programmer 1
+Romilton Sumawang           Feature Programmer 2
+Jessamaine Tangoan          Feature Programmer 3
+
+FARE RULES
+------------------------------------------------------------
+Base Fare:          PHP15.00 for the first 3 km of each ride
+Additional Fare:    PHP2.00 per extra km
+Passenger Discount: 15% for students, senior citizens, and PWDs
+
+============================================================
+
+Stops and routes loaded successfully.
+
+Main Menu
+1. Find a Route
+2. View All Stops
+3. Admin Mode
+4. Most Searched Destinations
+5. Exit
+Enter your choice (1-5): 1
+
+===== FIND A ROUTE =====
+Enter origin: Rizal Public Market
+Enter destination: Bagumbayan Central Terminal
+
+===== PASSENGER TYPE =====
+1. Regular
+2. Student
+3. Senior Citizen
+4. PWD
+Select passenger type (1-4): 4
+
+===== SORT ROUTES =====
+1. Cheapest Fare
+2. Shortest Distance
+3. Fewest Transfers
+Choose sorting preference (1-3): 2
+
+===== TOP 3 ROUTES =====
+
+Route 1
+Total Distance: 10.5 km
+Number of Rides: 1
+Number of Transfers: 0
+Total Fare: PHP 26.35
+Route Details:
+Rizal Public Market -> Bagumbayan Central Terminal (Del Pilar Route) - 10.5 km
+
+Route 2
+Total Distance: 10.5 km
+Number of Rides: 2
+Number of Transfers: 1
+Total Fare: PHP 34.00
+Route Details:
+Rizal Public Market -> Bonifacio Bay Mall (Bonifacio Route) - 3.0 km
+Bonifacio Bay Mall -> Bagumbayan Central Terminal (Del Pilar Route) - 7.5 km
+
+Route 3
+Total Distance: 10.5 km
+Number of Rides: 2
+Number of Transfers: 1
+Total Fare: PHP 35.70
+Route Details:
+Rizal Public Market -> S&M Mall (Del Pilar Route) - 9.0 km
+S&M Mall -> Bagumbayan Central Terminal (Rizal Route) - 1.5 km
+
+===== SELECT A ROUTE =====
+0. Skip route selection
+Select a route (0-3): 1
+
+===== FARE BREAKDOWN =====
+Ride 1 (10.5 km): 7.5 extra km counted as 8 km. PHP 15.00 + (8 * PHP 2.00) = PHP 31.00
+   -> Discount applied: PHP 31.00 less 15% = PHP 26.35
+--------------------------------
+Total Path Fare: PHP 26.35
+
+Total Fare: PHP 26.35
+Trip saved.
+
+Main Menu
+1. Find a Route
+2. View All Stops
+3. Admin Mode
+4. Most Searched Destinations
+5. Exit
+Enter your choice (1-5): 5
+Thank you for using PySakay!
